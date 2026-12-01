@@ -137,6 +137,7 @@ table.req .p{margin:0}
       <span class="chipf" data-f="zespol">Zespół koord.</span>
       <span class="chipf" data-f="fm">Fundusz Medyczny</span>
       <span class="chipf" data-f="domowe">Warunki domowe</span>
+      <span class="chipf" data-f="formy">Formularze online</span>
     </div>
     <div class="count" id="count"></div>
     <div class="list" id="list"></div>
@@ -171,6 +172,9 @@ async function init(){
   S.byCode={};S.bySlug={};
   for(const p of S.idx.programs){S.byCode[p.code]=p;S.bySlug[slug(p.code)]=p;p._n=norm([p.code,p.title,p.name,p.icd,p.subst,p.kod].join(' '));p._t=norm(p.txt)}
   S.zByKey={};for(const z of S.idx.zespoly)S.zByKey[z.key]=z;
+  S.formCount={};S.formsTotal=0;
+  try{await loadFormsModule();const fi=await window.PLForms.loadIndex();S.formsTotal=fi.forms.length;
+    for(const f of fi.forms)for(const c of f.programs)if(c!=='*')S.formCount[c]=(S.formCount[c]||0)+1;}catch(e){}
   $('#metaSub').textContent=S.idx.programs.length+' programów · obwieszczenie 10/2026 · zarz. NFZ 110/2026';
   S.filters=new Set(load('pl_filters',[]));
   document.querySelectorAll('.chipf').forEach(c=>{c.classList.toggle('on',S.filters.has(c.dataset.f));c.onclick=()=>{const f=c.dataset.f;
@@ -188,6 +192,7 @@ function matches(p){
   if(f.has('zespol')&&!p.flags.zespol)return false;
   if(f.has('fm')&&!p.flags.fm)return false;
   if(f.has('domowe')&&!p.flags.domowe)return false;
+  if(f.has('formy')&&!(S.formCount[p.code]||p.code==='B.162'))return false;
   const ts=terms();if(!ts.length)return true;
   return ts.every(t=>p._n.includes(t)||(f.has('ft')&&p._t.includes(t)));
 }
@@ -201,7 +206,7 @@ function renderList(){
   const arr=S.idx.programs.filter(matches);
   $('#count').textContent=arr.length===S.idx.programs.length?`Wszystkie programy (${arr.length})`:`Znaleziono: ${arr.length} z ${S.idx.programs.length}`;
   $('#list').innerHTML=arr.map(p=>{const sn=snippet(p);return`<a class="item ${S.curCode===p.code?'on':''}" href="#${slug(p.code)}">
-    <div class="c">${esc(p.code)}${p.flags.fm?' <span class="flag fm" style="padding:0 6px;font-size:10.5px">FM</span>':''}</div>
+    <div class="c">${esc(p.code)}${p.flags.fm?' <span class="flag fm" style="padding:0 6px;font-size:10.5px">FM</span>':''}${(S.formCount[p.code]||p.code==='B.162')?' <span class="flag y" style="padding:0 6px;font-size:10.5px" title="Formularze online">formularze</span>':''}</div>
     <div class="t">${esc(p.name||p.title)}</div><div class="m">${esc(p.icd)}</div>${sn?`<div class="hit">${sn}</div>`:''}</a>`}).join('')||'<p class="empty" style="padding:18px">Brak wyników.</p>';
 }
 
@@ -248,6 +253,7 @@ function availTabs(){
   t.push(['docs','Dokumenty',0]);
   t.push(['full','Pełny tekst',0]);
   if(p.code==='B.162')t.push(['form','Formularz kwalifikacji',0]);
+  t.push(['forms','Formularze online',S.formCount[p.code]||0]);
   return t;
 }
 
@@ -329,17 +335,31 @@ let dlNs=null;
 try{ if(window.claude&&window.claude.use) window.claude.use('downloads').then(x=>dlNs=x).catch(()=>{}); }catch(e){}
 document.addEventListener('click',async e=>{
   const a=e.target.closest('[data-dl]'); if(!a) return;
-  const isB64=a.dataset.dl.endsWith('.xlsx.json');
   if(!dlNs) return; // poza claude.ai – zwykłe pobieranie przez link
+  // w claude.ai pliki .xlsx są przechowywane jako .xlsx.json (base64), zapis przez mechanizm pobierania claude.ai
+  const isX=a.dataset.dl.endsWith('.xlsx');
   e.preventDefault();
   try{
     let blob;
-    if(isB64){ const j=await (await fetch(a.dataset.dl)).json(); const bin=atob(j.base64); const u=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i); blob=new Blob([u]); }
+    if(isX){ const j=await (await fetch(a.dataset.dl+'.json')).json(); const bin=atob(j.base64); const u=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i); blob=new Blob([u]); }
     else blob=await (await fetch(a.dataset.dl)).blob();
     await dlNs.save({filename:a.dataset.name,data:blob});
   }
-  catch(err){ if(!isB64&&(!err||err.code!=='declined')) window.open(a.href,'_blank'); }
+  catch(err){ if(!isX&&(!err||err.code!=='declined')) window.open(a.href,'_blank'); }
 });
+let formsLib=null;
+function loadFormsModule(){
+  if(window.PLForms)return Promise.resolve();
+  if(formsLib)return formsLib;
+  formsLib=new Promise((res,rej)=>{const s=document.createElement('script');s.src='modules/forms.js';s.onload=res;s.onerror=rej;document.head.appendChild(s)});
+  return formsLib;
+}
+function renderFormsTab(){
+  const p=S.cur;
+  setTimeout(()=>{const el=document.getElementById('plforms');if(!el)return;
+    loadFormsModule().then(()=>window.PLForms.mountProgram(el,p.code,p.name||p.title)).catch(()=>{el.innerHTML='<p class="empty">Nie udało się wczytać modułu formularzy.</p>'})},0);
+  return (p.code==='B.162'?`<div class="card" style="border-color:var(--warn)"><p style="margin:0">Formularze kwalifikacyjne B.162 (wniosek o kwalifikację, zmiana leczenia, decyzja zespołu) są w zakładce <a href="#" onclick="S.tab='form';renderProgram();return false"><b>Formularz kwalifikacji</b></a>. Poniżej dokumenty wspólne dla wszystkich programów.</p></div>`:'')+'<div id="plforms"><p class="note">Wczytywanie formularzy…</p></div>';
+}
 let formLib=null;
 function loadFormModule(){
   if(window.B162Form)return Promise.resolve();
@@ -369,6 +389,7 @@ function renderProgram(){
   else if(S.tab==='docs')body=renderDocsTab();
   else if(S.tab==='full')body=`<div class="fullwrap lt">${hl(p.fullHtml)}</div>`;
   else if(S.tab==='form')body=renderForm();
+  else if(S.tab==='forms')body=renderFormsTab();
   $('#view').innerHTML=`
    <div class="crumb">Załącznik ${esc(p.code)} do obwieszczenia MZ${sinceTxt?' · brzmienie od '+esc(sinceTxt):''}</div>
    <div class="ph"><h2><span class="codebig">${esc(p.code)}</span> ${esc(p.name||p.title)}</h2></div>
@@ -385,7 +406,7 @@ function renderProgram(){
      <span class="flag ${p.flags.domowe?'y':''}">${p.flags.domowe?'✓':'✗'} Leczenie w warunkach domowych</span>
      ${p.flags.fm?'<span class="flag fm">Fundusz Medyczny</span>':''}
    </div>
-   <nav class="tabs">${tabs.map(([k,l,n])=>`<button class="tab ${S.tab===k?'on':''} ${k==='form'?'special':''}" data-tab="${k}">${esc(l)}${n?`<span class="b">${n}</span>`:''}</button>`).join('')}</nav>
+   <nav class="tabs">${tabs.map(([k,l,n])=>`<button class="tab ${S.tab===k?'on':''} ${k==='form'||(k==='forms'&&n)?'special':''}" data-tab="${k}">${esc(l)}${n?`<span class="b">${n}</span>`:''}</button>`).join('')}</nav>
    <div class="pane">${body}</div>`;
   document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{S.tab=b.dataset.tab;renderProgram()});
 }
@@ -403,7 +424,9 @@ function renderHome(){
      <div class="stat"><div class="n">${n(p=>p.flags.zespol)}</div><div class="l">z zespołem koordynacyjnym</div></div>
      <div class="stat"><div class="n">${S.idx.zespoly.length}</div><div class="l">zespołów koordynacyjnych</div></div>
    </div>
-   <div class="card"><h3>Program pilotażowy – formularze online B.162</h3><p>Dla programu <a href="#B162"><b>B.162 – Leczenie pacjentów z kardiomiopatią</b></a> dostępne są formularze online: wniosek o kwalifikację, wniosek o zmianę leczenia i decyzja zespołu koordynacyjnego – z zapisem danych i generowaniem PDF.</p><p><a href="#b162-formularz" class="btn" style="text-decoration:none;display:inline-block">Otwórz formularze B.162 →</a></p></div>
+   <div class="card"><h3>Formularze online</h3><p>Wzory dokumentów z zarządzenia Prezesa NFZ – wnioski o kwalifikację, karty monitorowania, załączniki ze zgodą pacjenta i decyzje zespołów koordynacyjnych – można wypełnić online, zapisać w przeglądarce i pobrać jako PDF. Dostępne w zakładce <b>„Formularze online”</b> każdego programu (${S.formsTotal} wzorów; programy oznaczone na liście znacznikiem <span class="flag y" style="padding:0 6px;font-size:10.5px">formularze</span>). Karta włączenia świadczeniobiorcy i karta wydania leków są dostępne we wszystkich programach.</p>
+   <div class="ptags">${Object.keys(S.formCount).sort((a,b)=>parseFloat(a.slice(2))-parseFloat(b.slice(2))).map(c=>`<a href="#${slug(c)}" onclick="S.tab='forms'">${esc(c)} (${S.formCount[c]})</a>`).join('')}<a href="#b162-formularz">B.162 (3)</a></div>
+   <p class="note" style="margin-bottom:0">Dla programu B.162 formularze kwalifikacyjne mają rozszerzoną wersję (listy wyboru ośrodków, kontrola PESEL/NPWZ) oraz wersje offline: aktywne PDF i Excel.</p></div>
    <div class="card"><h3>Jak korzystać</h3><p class="note">Wybierz program z listy po lewej albo wyszukaj go po kodzie (np. „B.162”), nazwie, kodzie ICD-10 lub substancji. Włącz „Pełny tekst”, aby szukać w treści opisów programów (np. „NT-proBNP”) – trafienia zostaną podświetlone.</p></div>
   </div>`;
 }
@@ -413,12 +436,16 @@ function renderZespoly(){
    S.idx.zespoly.map(z=>{const ps=P.filter(p=>p.zespoly.includes(z.key));const jk=(z.info||[]).find(i=>/jednostka koordynuj/i.test(i.k));
     return `<div class="card"><h3>${esc(z.name)}</h3>${jk?`<div class="note" style="white-space:pre-line">Jednostka koordynująca: ${esc(jk.v)}</div>`:''}
      <div class="ptags">${ps.map(p=>`<a href="#${slug(p.code)}">${esc(p.code)}</a>`).join('')||'<span class="note">brak powiązanego programu w obwieszczeniu</span>'}</div>
+     ${ps.some(p=>S.formCount[p.code])||z.key==='kardio'?`<p class="note" style="margin:4px 0 8px">Formularze online: ${ps.filter(p=>S.formCount[p.code]||p.code==='B.162').map(p=>`<a href="#${slug(p.code)}" onclick="S.tab='${z.key==='kardio'?'form':'forms'}'">${esc(p.code)}</a>`).join(', ')}</p>`:''}
      <div class="docs">${z.docs.map(d=>docLink(d,d.kind.startsWith('Zakres'))).join('')}</div>${zInfo(z)}</div>`}).join('')+'</div>';
 }
 function renderDocs(){
   $('#view').innerHTML=`<div class="crumb">Zarządzenie Prezesa NFZ</div><h2 style="margin:6px 0 16px">Dokumenty wspólne</h2>
    <div class="card"><div class="docs">${S.idx.commonDocs.map(d=>docLink(d)).join('')}</div></div>
+   <div class="card"><h3>Formularze wspólne online</h3><p class="note" style="margin-top:-4px">Karta włączenia świadczeniobiorcy do programu lekowego i karta wydania leków – do wypełnienia online w zakładce „Formularze online” dowolnego programu.</p><div id="plforms-common"></div></div>
    <div class="card"><h3>Wymagania – część wspólna</h3>${S.idx.common.map(g=>`<h4>${esc(g.h)}</h4><table class="req">${g.rows.map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('')}</table>`).join('')}</div>`;
+  const el=document.getElementById('plforms-common');
+  if(el)loadFormsModule().then(()=>window.PLForms.mountProgram(el,'*','Dokumenty wspólne'));
 }
 init();
 </script>

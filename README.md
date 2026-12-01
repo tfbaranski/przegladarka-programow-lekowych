@@ -6,7 +6,8 @@ Statyczna strona internetowa (HTML + JSON + PDF), bez serwera aplikacyjnego i ba
 
 - 145 programów lekowych z obwieszczenia MZ (stan 10/2026), z treścią podzieloną na sekcje: kwalifikacja, leczenie i dawkowanie, badania i monitorowanie, kryteria wyłączenia, pełny tekst.
 - Dane z zarządzenia Prezesa NFZ nr 75/2026/DGL, ze zmianą wprowadzoną zarządzeniem nr 110/2026/DGL. Obejmują wymagania wobec świadczeniodawców, ryczałty diagnostyczne oraz dokumenty zespołów koordynacyjnych (PDF).
-- Program B.162 ma formularze online: wniosek o kwalifikację, wniosek o zmianę leczenia oraz decyzję zespołu. Każdy formularz pozwala generować PDF.
+- **Formularze online** – 76 wzorów dokumentów z załączników „Zakres działania zespołu koordynacyjnego” zarządzenia Prezesa NFZ (wnioski o kwalifikację i kontynuację, karty monitorowania, zgody pacjenta, decyzje zespołów) dla 30 programów (m.in. choroby ultrarzadkie, hormon wzrostu, SMA, CAR-T, akantoza, łuszczyca). Karta włączenia świadczeniobiorcy i karta wydania leków są dostępne we wszystkich programach. Każdy formularz można wypełnić, zapisać w przeglądarce i pobrać jako PDF.
+- Program B.162 ma rozszerzone formularze kwalifikacyjne: wniosek o kwalifikację, wniosek o zmianę leczenia oraz decyzję zespołu, z listą ośrodków i kontrolą PESEL/NPWZ.
 - Lista ośrodków realizujących B.162 pochodzi z API NFZ „Informator o umowach” i obejmuje umowy na 2026 r. z kodem 03.0000.462.02.
 - Wersje offline: aktywne PDF-y i plik Excel.
 
@@ -57,8 +58,10 @@ Strony nie da się otworzyć podwójnym kliknięciem `index.html`, bo przegląda
 | `data/index.json` | lista programów |
 | `data/p/*.json` | treść każdego programu |
 | `data/osrodki_b162.json` | ośrodki B.162 |
+| `data/forms/*.json` | definicje formularzy online (generowane z plików Word zarządzenia NFZ) |
+| `modules/forms.js` | moduł formularzy online dla wszystkich programów |
 | `modules/b162-form.js` | moduł formularzy B.162 |
-| `vendor/` | pdfmake (licencja MIT) |
+| `vendor/` | pdfmake i html-to-pdfmake (licencja MIT) |
 | `docs/` | PDF-y dokumentów z zarządzenia NFZ |
 | `docs/offline/` | formularze offline |
 
