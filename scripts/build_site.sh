@@ -4,9 +4,10 @@
 #   /przegladarka/  Przeglądarka programów lekowych (ten sam katalog repozytorium)
 #   /kontrakty/     dashboard z repozytorium nfz-kontrakty-pl
 #   /pacjenci/      dashboard z repozytorium PL-dashboard
-# Użycie: scripts/build_site.sh <katalog nfz-kontrakty-pl> <katalog PL-dashboard>
+#   /dynamika/      dynamika pacjentów w ośrodkach z repozytorium nfz-dynamika-pacjentow (dane z /pacjenci/data.json)
+# Użycie: scripts/build_site.sh <katalog nfz-kontrakty-pl> <katalog PL-dashboard> [<katalog nfz-dynamika-pacjentow>]
 set -euo pipefail
-K="${1:?podaj katalog nfz-kontrakty-pl}"; P="${2:?podaj katalog PL-dashboard}"
+K="${1:?podaj katalog nfz-kontrakty-pl}"; P="${2:?podaj katalog PL-dashboard}"; Y="${3:-}"
 OUT="${OUT:-_site}"
 rm -rf "$OUT"; mkdir -p "$OUT/assets" "$OUT/przegladarka" "$OUT/kontrakty/data" "$OUT/kontrakty/vendor" "$OUT/pacjenci"
 cp index.html CNAME .nojekyll "$OUT/"
@@ -24,4 +25,11 @@ json.dump({k: m[k] for k in ("generated", "rows", "total")}, open(sys.argv[2], "
 PY
 cp -r "$P"/. "$OUT/pacjenci/"
 rm -rf "$OUT/pacjenci/.git" "$OUT/pacjenci/.github" "$OUT/pacjenci/README.md"
+if [ -n "$Y" ] && [ -f "$Y/index.html" ]; then
+  mkdir -p "$OUT/dynamika"
+  cp -r "$Y"/. "$OUT/dynamika/"
+  rm -rf "$OUT/dynamika/.git" "$OUT/dynamika/.github" "$OUT/dynamika/README.md"
+else
+  echo "Uwaga: brak katalogu nfz-dynamika-pacjentow – pomijam /dynamika/" >&2
+fi
 echo "Złożono $OUT: $(find "$OUT" -type f | wc -l) plików, $(du -sh "$OUT" | cut -f1)"

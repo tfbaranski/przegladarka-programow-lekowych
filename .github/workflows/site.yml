@@ -32,8 +32,13 @@ jobs:
         with:
           repository: tfbaranski/PL-dashboard
           path: _src/pacjenci
+      - uses: actions/checkout@v4
+        continue-on-error: true   # serwis składa się dalej, nawet gdy repozytorium jest niedostępne
+        with:
+          repository: tfbaranski/nfz-dynamika-pacjentow
+          path: _src/dynamika
       - name: Złóż serwis
-        run: scripts/build_site.sh _src/kontrakty _src/pacjenci
+        run: scripts/build_site.sh _src/kontrakty _src/pacjenci _src/dynamika
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
