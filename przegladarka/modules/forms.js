@@ -46,51 +46,54 @@
 
   const CSS = `
   .pf{font-family:var(--sans,system-ui)}
-  .pf .info{background:var(--acc2,#e7f1ef);border-radius:10px;padding:10px 14px;font-size:13px;margin-bottom:12px;color:#22413d}
+  .pf .info{background:var(--acc2,#e7f1ef);border-radius:10px;padding:10px 14px;font-size:13px;margin-bottom:12px;color:var(--ink,#22413d)}
   .pf .grp{margin:14px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted,#666);font-weight:600}
   .pf .fl{display:grid;gap:8px}
-  .pf .fcard{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:11px 13px;border:1px solid var(--line,#ddd);border-radius:10px;background:#fff}
+  .pf .fcard{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:11px 13px;border:1px solid var(--line,#ddd);border-radius:10px;background:var(--panel,#fff);color:var(--ink,#111)}
   .pf .fcard .tt{font-size:14px;font-weight:500;line-height:1.3}
   .pf .fcard .mm{font-size:12px;color:var(--muted,#666);margin-top:2px}
-  .pf .btn{border:1px solid var(--line,#ccc);background:#fff;padding:7px 12px;border-radius:8px;cursor:pointer;font-size:13px;color:var(--ink,#111);white-space:nowrap}
+  .pf .btn{border:1px solid var(--line,#ccc);background:var(--panel,#fff);padding:7px 12px;border-radius:8px;cursor:pointer;font-size:13px;color:var(--ink,#111);white-space:nowrap}
   .pf .btn:hover{border-color:var(--acc,#0f5c55)}
-  .pf .btn.p{background:var(--acc,#0f5c55);border-color:var(--acc,#0f5c55);color:#fff;font-weight:600}
+  .pf .btn.p{background:var(--acc,#0f5c55);border-color:var(--acc,#0f5c55);color:var(--on-accent,#fff);font-weight:600}
   .pf .btn.s{padding:4px 9px;font-size:12px}
   .pf .saved{margin-top:6px}
-  .pf .sv{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;border:1px solid var(--line,#e3e3e3);background:#fff;margin-bottom:6px;cursor:pointer}
+  .pf .sv{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;border:1px solid var(--line,#e3e3e3);background:var(--panel,#fff);color:var(--ink,#111);margin-bottom:6px;cursor:pointer}
   .pf .sv:hover{border-color:var(--acc,#0f5c55)}
   .pf .sv .a{font-size:13px;font-weight:600}.pf .sv .b{font-size:11.5px;color:var(--muted,#666)}
   .pf .x{border:0;background:none;color:#a33;cursor:pointer;font-size:12px}
   .pf .bar{position:sticky;top:44px;z-index:4;background:var(--bg,#f4f5f2);padding:8px 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-bottom:1px solid var(--line,#ddd);margin-bottom:12px}
   .pf .status{font-size:12px;color:var(--muted,#666);margin-left:auto}
-  .pf .doc{background:#fff;border:1px solid var(--line,#ddd);border-radius:12px;padding:22px 26px;font-family:var(--serif,Georgia,serif);font-size:14px;line-height:1.55;overflow-x:auto}
+  .pf .doc{background:var(--panel,#fff);color:var(--ink,#111);border:1px solid var(--line,#ddd);border-radius:12px;padding:22px 26px;font-family:var(--serif,Georgia,serif);font-size:14px;line-height:1.55;overflow-x:auto}
   .pf .doc h2{font-family:var(--sans,system-ui);font-size:16px;margin:0 0 4px}
   .pf .doc .src{font-family:var(--sans,system-ui);font-size:11.5px;color:var(--muted,#666);margin-bottom:14px}
   .pf .doc .p{margin:.3em 0}
   .pf .doc .p.c{text-align:center}.pf .doc .p.r{text-align:right}
   .pf .doc .p.o{margin-left:1.2em}
   .pf .doc table.ft{border-collapse:collapse;margin:8px 0;width:100%;font-size:13.5px}
-  .pf .doc table.ft td,.pf .doc table.ft th{border:1px solid #c9d1cd;padding:5px 7px;vertical-align:top;text-align:left}
-  .pf .doc table.ft th{background:#f3f5f4;font-weight:600}
+  .pf .doc table.ft td,.pf .doc table.ft th{border:1px solid var(--line,#c9d1cd);padding:5px 7px;vertical-align:top;text-align:left}
+  .pf .doc table.ft th{background:var(--accent-soft,#f3f5f4);font-weight:600}
   .pf .doc .tw{overflow-x:auto}
-  .pf input.fi{font:inherit;font-family:var(--sans,system-ui);font-size:13.5px;border:0;border-bottom:1.5px solid #9fb3ad;background:#fffbe9;padding:1px 4px;max-width:100%;min-width:4em;color:#0b3fa8}
+  .pf input.fi{font:inherit;font-family:var(--sans,system-ui);font-size:13.5px;border:0;border-bottom:1.5px solid var(--muted,#9fb3ad);background:var(--fi-bg);padding:1px 4px;max-width:100%;min-width:4em;color:var(--fi-ink)}
   .pf input.fi-cell{display:block;width:100%;margin-top:3px}
-  .pf input.fi:focus,.pf textarea.fa:focus{outline:2px solid var(--acc,#0f5c55);outline-offset:0;background:#fff}
-  .pf textarea.fa{display:block;width:100%;font:inherit;font-family:var(--sans,system-ui);font-size:13.5px;border:1px solid #c9d1cd;border-radius:6px;background:#fffbe9;padding:5px 7px;resize:vertical;color:#0b3fa8;margin:4px 0}
+  .pf input.fi:focus,.pf textarea.fa:focus{outline:2px solid var(--acc,#0f5c55);outline-offset:0;background:var(--panel,#fff)}
+  .pf textarea.fa{display:block;width:100%;font:inherit;font-family:var(--sans,system-ui);font-size:13.5px;border:1px solid var(--line,#c9d1cd);border-radius:6px;background:var(--fi-bg);padding:5px 7px;resize:vertical;color:var(--fi-ink);margin:4px 0}
   .pf textarea.fa-cell{min-height:32px}
   .pf input.fk{width:16px;height:16px;vertical-align:-3px;margin:0 4px;accent-color:var(--acc,#0f5c55)}
   .pf .fc{display:inline-flex;gap:2px;align-items:center;margin:0 2px}
   .pf .fc i{font-style:normal;color:#999;margin:0 1px}
-  .pf .fc button,.pf button.fr{font:inherit;font-family:var(--sans,system-ui);font-size:12.5px;border:1px solid #b9c7c2;background:#fff;border-radius:6px;padding:1px 8px;cursor:pointer;color:#333}
-  .pf .fc button.on,.pf button.fr.on{background:var(--acc,#0f5c55);border-color:var(--acc,#0f5c55);color:#fff;font-weight:600}
+  .pf .fc button,.pf button.fr{font:inherit;font-family:var(--sans,system-ui);font-size:12.5px;border:1px solid var(--line,#b9c7c2);background:var(--panel,#fff);border-radius:6px;padding:1px 8px;cursor:pointer;color:var(--ink,#333)}
+  .pf .fc button.on,.pf button.fr.on{background:var(--acc,#0f5c55);border-color:var(--acc,#0f5c55);color:var(--on-accent,#fff);font-weight:600}
   .pf .fc.has button:not(.on){text-decoration:line-through;color:#999}
   .pf td.yn{text-align:center;vertical-align:middle;width:70px}
-  .pf .bad{background:#fdecea!important;border-color:#c0392b!important}
+  .pf .bad{background:var(--bad-bg)!important;border-color:#c0392b!important}
   .pf .peh{font-family:var(--sans,system-ui);font-size:11px;margin-left:4px}
   .pf .peh.ok{color:#1e7b34}.pf .peh.no{color:#b03a2e}
-  .pf .prog{height:6px;background:#e5ebe8;border-radius:99px;overflow:hidden;width:140px;display:inline-block;vertical-align:middle}
+  .pf .prog{height:6px;background:var(--line,#e5ebe8);border-radius:99px;overflow:hidden;width:140px;display:inline-block;vertical-align:middle}
   .pf .prog b{display:block;height:100%;background:var(--acc,#0f5c55)}
-  .pf .pv{margin-top:12px;border:1px solid var(--line,#ddd);border-radius:10px;overflow:hidden;background:#fff}
+  .pf .pv{margin-top:12px;border:1px solid var(--line,#ddd);border-radius:10px;overflow:hidden;background:var(--panel,#fff)}
+  .pf{--fi-bg:#fffbe9;--fi-ink:#0b3fa8;--bad-bg:#fdecea}
+  @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pf{--fi-bg:#3a3426;--fi-ink:#9dbcff;--bad-bg:#4a2522}}
+  :root[data-theme=dark] .pf{--fi-bg:#3a3426;--fi-ink:#9dbcff;--bad-bg:#4a2522}
   .pf .pv iframe{width:100%;height:80vh;border:0;display:block}
   @media(max-width:880px){.pf .doc{padding:14px 12px}.pf .bar{top:0}}
   `;
@@ -380,7 +383,7 @@
     const pv = S.root.querySelector('.pv');
     if (pv && r !== 'saved') {
       const url = URL.createObjectURL(blob);
-      pv.innerHTML = `<div style="display:flex;justify-content:space-between;padding:8px 12px;border-bottom:1px solid #ddd"><b style="font-size:13px">${esc(name)}</b><button class="btn s">Zamknij</button></div><iframe src="${url}" title="Podgląd PDF"></iframe>`;
+      pv.innerHTML = `<div style="display:flex;justify-content:space-between;padding:8px 12px;border-bottom:1px solid var(--line)"><b style="font-size:13px">${esc(name)}</b><button class="btn s">Zamknij</button></div><iframe src="${url}" title="Podgląd PDF"></iframe>`;
       pv.querySelector('button').onclick = () => { pv.innerHTML = ''; URL.revokeObjectURL(url); };
     }
     return blob;
