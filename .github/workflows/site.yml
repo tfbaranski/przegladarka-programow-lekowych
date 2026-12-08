@@ -1,0 +1,41 @@
+name: Publikacja serwisu programylekowe.info.pl
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "40 5 * * *"   # codziennie ok. 6:40; pobiera najnowsze dane i wersje narzędzi z pozostałych repozytoriów
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: tfbaranski/nfz-kontrakty-pl
+          path: _src/kontrakty
+      - uses: actions/checkout@v4
+        with:
+          repository: tfbaranski/PL-dashboard
+          path: _src/pacjenci
+      - name: Złóż serwis
+        run: scripts/build_site.sh _src/kontrakty _src/pacjenci
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

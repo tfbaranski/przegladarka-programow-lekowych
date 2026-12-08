@@ -1,3 +1,19 @@
+# Serwis programylekowe.info.pl
+
+Repozytorium jest właścicielem domeny i składa cały serwis (GitHub Pages, publikacja przez GitHub Actions – `.github/workflows/site.yml`):
+
+| Adres | Zawartość | Źródło |
+|---|---|---|
+| `/` | strona główna z kafelkami (`index.html`) | to repozytorium |
+| `/przegladarka/` | Przeglądarka programów lekowych | katalog `przegladarka/` w tym repozytorium |
+| `/kontrakty/` | Kontrakty NFZ na programy lekowe | repozytorium `tfbaranski/nfz-kontrakty-pl` |
+| `/pacjenci/` | Pacjenci i wydatki NFZ | repozytorium `tfbaranski/PL-dashboard` |
+
+Serwis składa się na nowo przy każdym pushu do `main`, codziennie około 6:40 (pobiera najnowsze wersje pozostałych narzędzi i dane o kontraktach) oraz ręcznie (Actions → Run workflow). Lokalnie: `scripts/build_site.sh <katalog nfz-kontrakty-pl> <katalog PL-dashboard>` tworzy katalog `_site`.
+Dawne adresy typu `programylekowe.info.pl/#B162` są przekierowywane na `/przegladarka/#B162`.
+
+---
+
 # Przeglądarka programów lekowych
 
 Statyczna strona internetowa (HTML + JSON + PDF), bez serwera aplikacyjnego i bazy danych.
