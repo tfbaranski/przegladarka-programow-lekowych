@@ -143,32 +143,32 @@
   .bf{--bf-acc:var(--acc,#0f5c55);font-family:var(--sans,system-ui)}
   .bf .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
   .bf .types{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:14px}
-  .bf .type{border:1px solid var(--line,#ddd);border-radius:12px;padding:12px 14px;background:#fff;cursor:pointer;text-align:left}
+  .bf .type{border:1px solid var(--line,#ddd);border-radius:12px;padding:12px 14px;background:var(--panel,#fff);color:var(--ink,#111);cursor:pointer;text-align:left}
   .bf .type:hover{border-color:var(--bf-acc)}
   .bf .type.on{border-color:var(--bf-acc);box-shadow:inset 0 0 0 1px var(--bf-acc);background:var(--acc2,#e7f1ef)}
   .bf .type b{display:block;font-size:14.5px;margin-bottom:3px}
   .bf .type span{font-size:12.5px;color:var(--muted,#666)}
   .bf .layout{display:grid;grid-template-columns:260px 1fr;gap:14px;align-items:start}
-  .bf .saved{background:#fff;border:1px solid var(--line,#ddd);border-radius:12px;padding:12px;position:sticky;top:56px;max-height:75vh;overflow:auto}
+  .bf .saved{background:var(--panel,#fff);color:var(--ink,#111);border:1px solid var(--line,#ddd);border-radius:12px;padding:12px;position:sticky;top:56px;max-height:75vh;overflow:auto}
   .bf .saved h4{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted,#666)}
   .bf .sv{padding:8px 9px;border-radius:8px;cursor:pointer;border:1px solid transparent;margin-bottom:4px}
-  .bf .sv:hover{background:#f6f8f6}
+  .bf .sv:hover{background:var(--accent-soft,#f6f8f6)}
   .bf .sv.on{border-color:var(--bf-acc);background:var(--acc2,#e7f1ef)}
   .bf .sv .a{font-size:13px;font-weight:600}
   .bf .sv .b{font-size:11.5px;color:var(--muted,#666)}
   .bf .sv .x{float:right;border:0;background:none;color:#a33;cursor:pointer;font-size:12px;padding:0 2px}
-  .bf fieldset{border:1px solid var(--line,#ddd);border-radius:12px;background:#fff;padding:14px 16px 16px;margin:0 0 12px}
+  .bf fieldset{border:1px solid var(--line,#ddd);border-radius:12px;background:var(--panel,#fff);color:var(--ink,#111);padding:14px 16px 16px;margin:0 0 12px}
   .bf legend{font-weight:600;font-size:14px;padding:0 6px}
   .bf .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px 14px;margin-bottom:10px}
   .bf label.f{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--muted,#555)}
-  .bf input[type=text],.bf input[type=date],.bf input[type=email],.bf input[type=tel],.bf select,.bf textarea{font:inherit;font-size:14px;color:var(--ink,#111);padding:7px 9px;border:1px solid #cfd6d2;border-radius:7px;background:#fcfdfc;width:100%}
+  .bf input[type=text],.bf input[type=date],.bf input[type=email],.bf input[type=tel],.bf select,.bf textarea{font:inherit;font-size:14px;color:var(--ink,#111);padding:7px 9px;border:1px solid var(--line,#cfd6d2);border-radius:7px;background:var(--bf-in);width:100%}
   .bf textarea{min-height:64px;resize:vertical}
   .bf input:focus,.bf select:focus,.bf textarea:focus{outline:2px solid var(--bf-acc);outline-offset:-1px}
-  .bf .err input,.bf .err select,.bf .err textarea,.bf .err.seg{border-color:#c0392b!important;background:#fdf3f2}
+  .bf .err input,.bf .err select,.bf .err textarea,.bf .err.seg{border-color:#c0392b!important;background:var(--bf-err)}
   .bf .hint{font-size:11.5px;color:var(--muted,#777)}
-  .bf .ok{color:var(--bf-acc)} .bf .bad{color:#c0392b}
-  .bf .seg{display:inline-flex;border:1px solid #cfd6d2;border-radius:8px;overflow:hidden}
-  .bf .seg label{padding:5px 11px;font-size:13px;cursor:pointer;border-right:1px solid #cfd6d2;color:var(--ink,#111);display:flex;align-items:center;gap:5px}
+  .bf .ok{color:var(--bf-acc)} .bf .bad{color:var(--bad,#c0392b)}
+  .bf .seg{display:inline-flex;border:1px solid var(--line,#cfd6d2);border-radius:8px;overflow:hidden}
+  .bf .seg label{padding:5px 11px;font-size:13px;cursor:pointer;border-right:1px solid var(--line,#cfd6d2);color:var(--ink,#111);display:flex;align-items:center;gap:5px}
   .bf .seg label:last-child{border-right:0}
   .bf .seg input{margin:0}
   .bf .seg label.on{background:var(--acc2,#e7f1ef);color:var(--bf-acc);font-weight:600}
@@ -182,20 +182,23 @@
   .bf .exam .t{font-weight:600;font-size:13.5px;margin-bottom:6px}
   .bf .tag{font-size:11px;background:var(--warnbg,#fbf1e3);color:var(--warn,#8a4b08);border-radius:999px;padding:1px 7px;margin-left:6px;font-weight:500}
   .bf .contacts .c{display:grid;grid-template-columns:1.2fr 1.5fr 1.2fr .9fr auto;gap:8px;margin-bottom:6px;align-items:end}
-  .bf .btn{border:1px solid var(--line,#ccc);background:#fff;padding:7px 12px;border-radius:8px;cursor:pointer;font-size:13px;color:var(--ink,#111)}
+  .bf .btn{border:1px solid var(--line,#ccc);background:var(--panel,#fff);padding:7px 12px;border-radius:8px;cursor:pointer;font-size:13px;color:var(--ink,#111)}
   .bf .btn:hover{border-color:var(--bf-acc)}
-  .bf .btn.p{background:var(--bf-acc);border-color:var(--bf-acc);color:#fff;font-weight:600}
+  .bf .btn.p{background:var(--bf-acc);border-color:var(--bf-acc);color:var(--on-accent,#fff);font-weight:600}
   .bf .btn.s{padding:4px 9px;font-size:12px}
-  .bf .errs{background:#fdf3f2;border:1px solid #f0c9c4;border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:13px}
+  .bf .errs{background:var(--bf-err);border:1px solid var(--bf-errb);color:var(--ink,#111);border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:13px}
   .bf .errs ul{margin:6px 0 0;padding-left:18px;max-height:160px;overflow:auto}
   .bf .errs a{color:#a33;cursor:pointer;text-decoration:underline}
-  .bf .info{background:var(--acc2,#e7f1ef);border-radius:10px;padding:10px 14px;font-size:13px;margin-bottom:12px;color:#22413d}
-  .bf .warnbox{background:var(--warnbg,#fbf1e3);border-radius:10px;padding:10px 14px;font-size:13px;margin:8px 0;color:#6b3a06}
+  .bf .info{background:var(--acc2,#e7f1ef);border-radius:10px;padding:10px 14px;font-size:13px;margin-bottom:12px;color:var(--ink,#22413d)}
+  .bf .warnbox{background:var(--warnbg,#fbf1e3);border-radius:10px;padding:10px 14px;font-size:13px;margin:8px 0;color:var(--warn,#6b3a06)}
   .bf .status{font-size:12px;color:var(--muted,#666);margin-left:auto}
   .bf .actions{position:sticky;bottom:0;background:var(--bg,#f4f5f2);padding:10px 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line,#ddd);z-index:4}
-  .bf .preview{margin-top:12px;border:1px solid var(--line,#ddd);border-radius:10px;overflow:hidden;background:#fff}
+  .bf .preview{margin-top:12px;border:1px solid var(--line,#ddd);border-radius:10px;overflow:hidden;background:var(--panel,#fff)}
   .bf .preview iframe{width:100%;height:80vh;border:0;display:block}
-  .bf .toast{font-size:13px;padding:8px 12px;border-radius:8px;background:#22413d;color:#fff}
+  .bf .toast{font-size:13px;padding:8px 12px;border-radius:8px;background:var(--ink,#22413d);color:var(--bg,#fff)}
+  .bf{--bf-in:#fcfdfc;--bf-err:#fdf3f2;--bf-errb:#f0c9c4}
+  @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .bf{--bf-in:#2a2723;--bf-err:#47231f;--bf-errb:#7a3a33}}
+  :root[data-theme=dark] .bf{--bf-in:#2a2723;--bf-err:#47231f;--bf-errb:#7a3a33}
   @media(max-width:880px){.bf .layout{grid-template-columns:1fr}.bf .saved{position:static;max-height:none}.bf .contacts .c{grid-template-columns:1fr 1fr}}
   `;
 
@@ -373,7 +376,7 @@
           ${state.showErr && state.errs.length ? `<div class="errs"><b>Do uzupełnienia przed wygenerowaniem PDF (${state.errs.length}):</b><ul>${state.errs.map(e => `<li><a data-goto="${e.p}">${esc(e.m)}</a></li>`).join('')}</ul><div style="margin-top:8px"><button class="btn s" data-act="pdfdraft">Generuj mimo braków (wersja robocza)</button></div></div>` : ''}
           <form onsubmit="return false" autocomplete="off">${c.type === 'kwal' ? formKwal() : c.type === 'zmiana' ? formZmiana() : formDec()}</form>
           <div class="actions"><button class="btn p" data-act="pdf">Generuj PDF</button><button class="btn" data-act="save">Zapisz</button><button class="btn" data-act="dup">Duplikuj</button><button class="btn" data-act="clear">Wyczyść formularz</button>${dlNote}<span class="status">${esc(state.msg)}</span></div>
-          <div class="pv"></div>` : `<div class="info" style="background:#fff;border:1px solid var(--line,#ddd)">Wybierz rodzaj dokumentu powyżej, aby utworzyć nowy formularz, albo otwórz zapisany dokument z listy.</div>`}
+          <div class="pv"></div>` : `<div class="info" style="background:var(--panel,#fff);border:1px solid var(--line,#ddd)">Wybierz rodzaj dokumentu powyżej, aby utworzyć nowy formularz, albo otwórz zapisany dokument z listy.</div>`}
         </section>
       </div></div>`;
     renderSavedList();
