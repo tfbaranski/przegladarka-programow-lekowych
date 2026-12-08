@@ -17,7 +17,7 @@
 
 /* ===== Wspólny wygląd narzędzi programylekowe.info.pl =====
    Neutralna paleta grafitu i kamienia, IBM Plex, jasny i ciemny tryb.
-   Używane przez: Przeglądarka programów lekowych, Kontrakty NFZ, Pacjenci i wydatki. */
+   Używane przez: Przeglądarka programów lekowych, Kontrakty NFZ, Pacjenci i wydatki, Dynamika pacjentów w ośrodkach. */
 :root{
   --bg:#ebe9e4; --panel:#ffffff; --ink:#24221f; --ink2:#4a4640; --muted:#6a655d; --line:#dcd8d0; --axis:#c3bdb2;
   --accent:#3b3834; --accent-soft:#ebe8e2; --on-accent:#ffffff; --warn:#9a5b00; --warn-bg:#fff1d6; --star:#b8860b;

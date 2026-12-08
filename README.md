@@ -8,8 +8,9 @@ Repozytorium jest właścicielem domeny i składa cały serwis (GitHub Pages, pu
 | `/przegladarka/` | Przeglądarka programów lekowych | katalog `przegladarka/` w tym repozytorium |
 | `/kontrakty/` | Kontrakty NFZ na programy lekowe | repozytorium `tfbaranski/nfz-kontrakty-pl` |
 | `/pacjenci/` | Pacjenci i wydatki NFZ | repozytorium `tfbaranski/PL-dashboard` |
+| `/dynamika/` | Dynamika pacjentów w ośrodkach (zmiana kw/kw, dane z `/pacjenci/data.json`) | repozytorium `tfbaranski/nfz-dynamika-pacjentow` |
 
-Serwis składa się na nowo przy każdym pushu do `main`, codziennie około 6:40 (pobiera najnowsze wersje pozostałych narzędzi i dane o kontraktach) oraz ręcznie (Actions → Run workflow). Lokalnie: `scripts/build_site.sh <katalog nfz-kontrakty-pl> <katalog PL-dashboard>` tworzy katalog `_site`.
+Serwis składa się na nowo przy każdym pushu do `main`, codziennie około 6:40 (pobiera najnowsze wersje pozostałych narzędzi i dane o kontraktach) oraz ręcznie (Actions → Run workflow). Lokalnie: `scripts/build_site.sh <katalog nfz-kontrakty-pl> <katalog PL-dashboard> [<katalog nfz-dynamika-pacjentow>]` tworzy katalog `_site`.
 Dawne adresy typu `programylekowe.info.pl/#B162` są przekierowywane na `/przegladarka/#B162`.
 
 ---
