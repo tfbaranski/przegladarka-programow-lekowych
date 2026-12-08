@@ -8,8 +8,9 @@
 set -euo pipefail
 K="${1:?podaj katalog nfz-kontrakty-pl}"; P="${2:?podaj katalog PL-dashboard}"
 OUT="${OUT:-_site}"
-rm -rf "$OUT"; mkdir -p "$OUT/przegladarka" "$OUT/kontrakty/data" "$OUT/kontrakty/vendor" "$OUT/pacjenci"
+rm -rf "$OUT"; mkdir -p "$OUT/assets" "$OUT/przegladarka" "$OUT/kontrakty/data" "$OUT/kontrakty/vendor" "$OUT/pacjenci"
 cp index.html CNAME .nojekyll "$OUT/"
+cp -r assets/. "$OUT/assets/"
 cp -r przegladarka/. "$OUT/przegladarka/"
 cp "$K/index.html" "$OUT/kontrakty/"
 cp "$K/vendor/xlsx.full.min.js" "$OUT/kontrakty/vendor/"

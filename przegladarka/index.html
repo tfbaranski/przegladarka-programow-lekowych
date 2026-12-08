@@ -4,38 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Przeglądarka programów lekowych</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/theme.css">
 <style>
-:root{
-  --bg:#f4f5f2; --panel:#ffffff; --ink:#1c2321; --muted:#5d6a66; --line:#dfe3df; --soft:#eef1ed;
-  --acc:#0f5c55; --acc2:#e7f1ef; --warn:#8a4b08; --warnbg:#fbf1e3; --mark:#ffe58a;
-  --sans:'IBM Plex Sans',system-ui,sans-serif; --serif:'IBM Plex Serif',Georgia,serif;
-}
+:root{--soft:var(--accent-soft);--acc:var(--accent);--acc2:var(--accent-soft);--warnbg:var(--warn-bg)}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
-body{font-family:var(--sans);color:var(--ink);background:var(--bg);font-size:15px;line-height:1.5}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);font-size:14.5px;line-height:1.5;display:flex;flex-direction:column;height:100vh;font-variant-numeric:tabular-nums}
 a{color:var(--acc)}
 button{font:inherit}
-.app{display:grid;grid-template-columns:340px 1fr;height:100vh}
+.app{display:grid;grid-template-columns:340px 1fr;flex:1;min-height:0}
 /* sidebar */
 .side{background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
-.brand{padding:18px 18px 10px}
-.brand h1{font-size:17px;margin:0;letter-spacing:-.01em}
+.brand{padding:14px 18px 8px}
 .brand .sub{font-size:12px;color:var(--muted);margin-top:2px}
-.nav{display:flex;gap:6px;padding:0 18px 10px}
-.nav a{font-size:12.5px;text-decoration:none;padding:4px 9px;border-radius:999px;background:var(--soft);color:var(--ink)}
-.nav a.on{background:var(--acc);color:#fff}
 .search{padding:0 18px 8px}
-.search input[type=search]{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fbfcfb}
+.search input[type=search]{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:var(--r-ctl);font:inherit;color:var(--ink);background:var(--bg)}
 .search input:focus{outline:2px solid var(--acc);outline-offset:-1px}
 .opts{display:flex;flex-wrap:wrap;gap:6px;padding:0 18px 10px;font-size:12.5px}
-.chipf{border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 9px;cursor:pointer;color:var(--muted)}
+.chipf{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:3px 9px;cursor:pointer;color:var(--muted)}
 .chipf.on{border-color:var(--acc);background:var(--acc2);color:var(--acc);font-weight:500}
 .count{font-size:12px;color:var(--muted);padding:0 18px 6px}
 .list{overflow:auto;flex:1;border-top:1px solid var(--line)}
 .item{display:block;padding:9px 18px;border-bottom:1px solid var(--soft);text-decoration:none;color:var(--ink);cursor:pointer}
-.item:hover{background:#f7f9f7}
+.item:hover{background:var(--bg)}
 .item.on{background:var(--acc2);box-shadow:inset 3px 0 0 var(--acc)}
 .item .c{font-weight:600;font-size:13px;color:var(--acc)}
 .item .t{font-size:13px;line-height:1.35}
@@ -62,16 +53,16 @@ button{font:inherit}
 .tab .b{font-size:11px;background:var(--soft);border-radius:999px;padding:0 6px;margin-left:4px;color:var(--muted)}
 .tab.special{color:var(--warn)}
 .pane{padding-top:18px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:18px 20px;margin-bottom:14px}
 .card h3{margin:0 0 10px;font-size:15.5px}
 .card h4{margin:14px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .part{font-size:12px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--warn);background:var(--warnbg);display:inline-block;padding:3px 9px;border-radius:6px;margin:6px 0 10px}
 .summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-bottom:14px}
-.sum{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:14px 16px}
 .sum .k{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .sum .v{font-size:15px;font-weight:600;margin-top:2px}
 .sum .d{font-size:13px;color:var(--muted);margin-top:4px;white-space:pre-line}
-.yes{color:var(--acc)} .no{color:#8b8f8d}
+.yes{color:var(--acc)} .no{color:var(--muted)}
 /* legal text */
 .lt{font-family:var(--serif);font-size:14.5px;line-height:1.55}
 .lt .p{margin:.28em 0;padding-left:calc(var(--lv) * 1.4em)}
@@ -92,34 +83,31 @@ table.req th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;colo
 table.req .p{margin:0}
 .docs{display:grid;gap:8px}
 .doc{display:flex;gap:12px;align-items:center;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--panel);text-decoration:none;color:var(--ink)}
-.doc:hover{border-color:var(--acc);background:#fbfdfc}
+.doc:hover{border-color:var(--acc);background:var(--bg)}
 .doc .ic{flex:none;width:34px;height:40px;border-radius:5px;background:#c2410c;color:#fff;font-size:10px;font-weight:700;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px}
-.doc .ic.q{background:var(--acc)}
+.doc .ic.q{background:var(--acc);color:var(--on-accent)}
 .doc .tt{font-size:14px;font-weight:500;line-height:1.3}
 .doc .mm{font-size:12px;color:var(--muted)}
 .note{font-size:13px;color:var(--muted)}
 .empty{color:var(--muted);font-style:italic}
 .home h2{font-size:26px;margin:6px 0}
 .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:18px 0}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:14px 16px}
 .stat .n{font-size:26px;font-weight:700;color:var(--acc)}
 .stat .l{font-size:13px;color:var(--muted)}
 .zlist .card h3{margin-bottom:4px}
 .ptags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .ptags a{font-size:12px;background:var(--acc2);color:var(--acc);padding:2px 8px;border-radius:999px;text-decoration:none}
 .menu-btn{display:none}
-.home{display:inline-block;font-size:12px;color:var(--muted);text-decoration:none;margin-bottom:8px}
-.home:hover,.home:focus-visible{color:var(--ink);text-decoration:underline}
-.homem{display:none}
 .tools{display:flex;gap:8px}
-.btn{border:1px solid var(--line);background:var(--panel);padding:6px 11px;border-radius:8px;cursor:pointer;font-size:13px;color:var(--ink)}
+.btn{border:1px solid var(--line);background:var(--panel);padding:6px 12px;border-radius:var(--r-ctl);cursor:pointer;font-size:13.5px;font-weight:500;color:var(--ink)}
 .btn:hover{border-color:var(--acc)}
 @media (max-width:880px){
+  body{display:block;height:auto}
   .app{grid-template-columns:1fr;height:auto}
   .side{position:fixed;inset:0;z-index:30;transform:translateX(-100%);transition:transform .2s}
   .side.open{transform:none}
   .menu-btn{display:inline-block;position:sticky;top:0;z-index:20;margin:10px 0 0 14px}
-  .homem{display:inline-block;margin:10px 0 0 12px;font-size:13px;padding:7px 4px}
   .wrap{padding:14px 16px 50px}
   .ph h2{font-size:20px}
   .main{overflow:visible}
@@ -129,10 +117,14 @@ table.req .p{margin:0}
 </style>
 </head>
 <body>
+<header class="hubbar">
+  <a class="hb-home" href="../" title="Wróć do strony głównej serwisu">← Strona główna</a>
+  <h1>Przeglądarka programów lekowych</h1>
+  <nav class="hb-tabs" id="nav"><a href="#start" data-nav="start">Start</a><a href="#zespoly" data-nav="zespoly">Zespoły</a><a href="#dokumenty" data-nav="dokumenty">Dokumenty</a></nav>
+</header>
 <div class="app">
   <aside class="side" id="side">
-    <div class="brand"><button class="btn closeside" onclick="side(false)">✕</button><a class="home" href="../">← Strona główna</a><h1>Programy lekowe</h1><div class="sub" id="metaSub">Wczytywanie…</div></div>
-    <div class="nav"><a href="#start" data-nav="start">Start</a><a href="#zespoly" data-nav="zespoly">Zespoły</a><a href="#dokumenty" data-nav="dokumenty">Dokumenty</a></div>
+    <div class="brand"><button class="btn closeside" onclick="side(false)">✕</button><div class="sub" id="metaSub">Wczytywanie…</div></div>
     <div class="search"><input type="search" id="q" placeholder="Szukaj: kod, nazwa, ICD-10, substancja…" autocomplete="off"></div>
     <div class="opts" id="opts">
       <span class="chipf" data-f="ft" title="Szukaj także w treści programów">Pełny tekst</span>
@@ -147,7 +139,7 @@ table.req .p{margin:0}
     <div class="list" id="list"></div>
   </aside>
   <main class="main" id="main">
-    <button class="btn menu-btn" onclick="side(true)">☰ Lista programów</button><a class="home homem" href="../">← Strona główna</a>
+    <button class="btn menu-btn" onclick="side(true)">☰ Lista programów</button>
     <div class="wrap" id="view"></div>
   </main>
 </div>
