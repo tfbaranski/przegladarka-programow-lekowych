@@ -84,8 +84,16 @@ footer a{color:inherit}
       <div class="tags"><span class="tag">CHB efektywna</span><span class="tag">Obwieszczenie MZ</span><span class="tag">Dane NFZ</span></div>
       <div class="go">Otwórz <span>→</span></div>
     </a>
+    <a class="tile" href="konkursy/">
+      <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5"/><path d="m9.5 14.5 2 2 3.5-4"/></svg></div>
+      <h2>Konkursy NFZ na programy lekowe</h2>
+      <p>Postępowania konkursowe i rokowania na programy lekowe we wszystkich 16 oddziałach wojewódzkich NFZ: otwarte konkursy, zmiany z ostatniego tygodnia, wybrane ośrodki i dokumenty rozstrzygnięć. Wyszukiwanie po programie i numerze B.xx.</p>
+      <div class="stat" id="pstat"></div>
+      <div class="tags"><span class="tag">16 OW</span><span class="tag">2026–2027</span><span class="tag">Aktualizacja codziennie</span></div>
+      <div class="go">Otwórz <span>→</span></div>
+    </a>
   </div>
-  <p class="note">Dane pochodzą z publicznych źródeł: Narodowego Funduszu Zdrowia (API „Umowy NFZ”, zarządzenia Prezesa NFZ, Otwarte Dane NFZ) oraz obwieszczeń Ministra Zdrowia. Liczby dla poszczególnych ośrodków w widoku pacjentów są szacunkami, a metodologia jest opisana w tym narzędziu. Serwis nie zastępuje oficjalnych dokumentów ani porady lekarskiej.</p>
+  <p class="note">Dane pochodzą z publicznych źródeł: Narodowego Funduszu Zdrowia (API „Umowy NFZ”, zarządzenia Prezesa NFZ, Otwarte Dane NFZ, portale konkursowe oddziałów wojewódzkich) oraz obwieszczeń Ministra Zdrowia. Liczby dla poszczególnych ośrodków w widoku pacjentów są szacunkami, a metodologia jest opisana w tym narzędziu. Serwis nie zastępuje oficjalnych dokumentów ani porady lekarskiej.</p>
 </main>
 </div>
 <footer><div class="wrap">programylekowe.info.pl · narzędzia statyczne, bez kont i bez śledzenia</div></footer>
@@ -100,6 +108,10 @@ footer a{color:inherit}
     var nf=new Intl.NumberFormat('pl-PL',{maximumFractionDigits:1});
     var sum=m.total?nf.format(m.total/1e9)+' mld zł · ':'';
     el.textContent=sum+nf.format(m.rows).replace(/ /g,' ')+' pozycji · stan na '+m.generated.slice(0,10).split('-').reverse().join('.').replace(/^0/,'')+' r.';
+  }).catch(function(){});
+  fetch('konkursy/meta.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(m){
+    if(!m)return;var el=document.getElementById('pstat');if(!el)return;
+    el.textContent=m.otwarte+' otwartych · '+m.postepowania+' postępowań · stan na '+m.wygenerowano.slice(0,10).split('-').reverse().join('.').replace(/^0/,'')+' r.';
   }).catch(function(){});
 })();
 </script>

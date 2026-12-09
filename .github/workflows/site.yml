@@ -5,6 +5,7 @@ on:
     branches: [main]
   schedule:
     - cron: "40 5 * * *"   # codziennie ok. 6:40; pobiera najnowsze dane i wersje narzędzi z pozostałych repozytoriów
+    - cron: "20 7,13,19 * * *"   # dodatkowo 8:20, 14:20 i 20:20 (zimą) – świeże dane konkursów NFZ (/konkursy/)
   workflow_dispatch:
 
 permissions:
@@ -37,8 +38,13 @@ jobs:
         with:
           repository: tfbaranski/nfz-dynamika-pacjentow
           path: _src/dynamika
+      - uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: tfbaranski/nfz_przetargi
+          path: _src/konkursy
       - name: Złóż serwis
-        run: scripts/build_site.sh _src/kontrakty _src/pacjenci _src/dynamika
+        run: scripts/build_site.sh _src/kontrakty _src/pacjenci _src/dynamika _src/konkursy
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
