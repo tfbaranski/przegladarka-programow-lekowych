@@ -114,7 +114,7 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding:16px 0 24px;font
       <p><b>CHB efektywna</b> (cena hurtowa brutto) to średnia cena z VAT i marżą hurtową, jaką szpital płaci hurtowni, wzięta z faktur, po których NFZ rozlicza lek (nie wyżej niż limit finansowania; § 15 ust. 3 zarządzenia 75/2026/DGL). Liczona jako refundacja wszystkich opakowań substancji ÷ rozliczone jednostki (tabela IV.3.2 sprawozdań NFZ, cały kraj, wszystkie programy) × zawartość opakowania. Gdy substancja ma kilka opakowań, wszystkie dostają tę samą cenę za jednostkę. Nie uwzględnia zwrotów RSS, które firmy płacą NFZ osobno.</p>
       <p><b>Dlaczego cena jest półroczna.</b> Zużycie w jednostkach NFZ publikuje tylko w tabeli IV.3.2 za I półrocze i cały rok. Refundację na EAN publikuje co miesiąc, więc refundacja i koszt na pacjenta są kwartalne, a w ostatnich miesiącach miesięczne.</p>
       <p><b>Ceny z obwieszczenia</b> MZ od 1.10.2026 (część B): UCZ (urzędowa cena zbytu, netto, cena „z listy”), urzędowa CHB (maks.), czyli UCZ z urzędową marżą hurtową i VAT, oraz limit finansowania. Urzędowa CHB (maks.) jest na wykresie linią odniesienia. Gdy limit jest niższy od niej, NFZ płaci najwyżej limit.</p>
-      <p><b>Zawartość opakowania</b> odczytujemy automatycznie z nazwy i opakowania w obwieszczeniu. Gdy CHB efektywna wychodzi poniżej 12% albo powyżej 140% urzędowej CHB (maks.), nie pokazujemy dla opakowania ceny („brak wiarygodnej ceny”): zwykle moce mają płaską cenę, substancja ma tanie generyki obok drogiej postaci albo zużycie w IV.3.2 jest podane w innej jednostce. Refundacja i pacjenci są pokazywani normalnie.</p>
+      <p><b>Zawartość opakowania</b> odczytujemy automatycznie z nazwy i opakowania w obwieszczeniu. Gdy CHB efektywna wychodzi poniżej 12% albo powyżej 140% urzędowej CHB (maks.), opakowanie jest oznaczone „do weryfikacji”: zwykle moce mają płaską cenę, substancja ma tanie generyki obok drogiej postaci albo zużycie w IV.3.2 jest podane w innej jednostce.</p>
       <p><b>Roczna terapia</b> = dawka roczna wg ChPL ÷ zawartość opakowania × CHB efektywna. Dawkowanie jest na razie uzupełnione dla leków programu B.6 (dorosły 70 kg, leczenie ciągłe przez 12 miesięcy).</p>
       <p><b>Koszt praktyczny</b> = refundacja z 4 kwartałów ÷ pacjenci z tego samego okna ICD-10 × EAN. Pacjent liczony jest raz na ośrodek i rozpoznanie, więc liczba może być lekko zawyżona, a koszt zaniżony.</p>
       <p><b>II półrocze 2024</b> wychodzi o ok. 8% taniej prawie dla wszystkich substancji; to najpewniej efekt danych NFZ.</p>
@@ -140,7 +140,7 @@ const lastIdx=a=>{for(let i=a.length-1;i>=0;i--)if(a[i]!=null)return i;return -1
 const inProg=(p,g)=>g==='*'||p.progs.some(x=>x.p===g);
 const prod=()=>prods.find(p=>p.id===st.p);
 const sku=()=>prod().skus.find(s=>s.ean===st.e)||prod().skus[0];
-const packPrice=(p,s)=>p.cena.map(c=>c!=null&&s.mg&&!s.bad?c*s.mg:null);
+const packPrice=(p,s)=>p.cena.map(c=>c!=null&&s.mg?c*s.mg:null);
 const yearPrice=(p,s)=>p.doseMg&&s.mg?packPrice(p,s).map(v=>v==null?null:v*p.doseMg/s.mg):p.cena.map(()=>null);
 const lastPack=(p,s)=>packPrice(p,s)[lastIdx(p.cena)];
 const unitName=u=>({'1 MG':'mg','1 MCG':'µg','0.001 MG':'µg','1 J.M.':'j.m.','1 J.':'j.','1 G':'g','1 ML':'ml','1000 J.M.':'tys. j.m.'})[u]||u.replace(/^1 /,'').toLowerCase();
@@ -194,9 +194,9 @@ function render(){
    ${p.dose?`<dt>Dawkowanie wg ChPL</dt><dd>${esc(p.dose)}</dd>`:''}</dl>
    <h3>Programy z tą substancją (osoby, ostatnie półrocze)</h3>
    <div class="progs">${p.progs.map(g=>`<span class="chip${g.p===st.g?' on':''}" title="${esc(g.n)}">${esc(g.p)} · ${esc(nf(g.os))}</span>`).join('')||'<span class="sub">brak danych</span>'}</div>
-   <h3>Opakowania</h3><div class="skus">${p.skus.map(k=>{const pp=lastPack(p,k);return `<button data-e="${esc(k.ean)}" aria-pressed="${k.ean===s.ean}"><span>${esc(k.pack||'opakowanie')}<br><small>${esc(String(k.n).split(/,\s/).at(-1))} · EAN ${esc(k.ean)}</small></span><span class="num">${esc(pp!=null?zl(pp):'—')}${k.bad?'<br><small class="warn">brak wiarygodnej ceny</small>':k.list&&k.list.hurt&&pp!=null?`<br><small>${esc(nf(pp/k.list.hurt*100))}% urzędowej CHB</small>`:!k.list?'<br><small>poza obwieszczeniem</small>':''}</span></button>`}).join('')}</div>`;
+   <h3>Opakowania</h3><div class="skus">${p.skus.map(k=>{const pp=lastPack(p,k);return `<button data-e="${esc(k.ean)}" aria-pressed="${k.ean===s.ean}"><span>${esc(k.pack||'opakowanie')}<br><small>${esc(String(k.n).split(/,\s/).at(-1))} · EAN ${esc(k.ean)}</small></span><span class="num">${esc(pp!=null?zl(pp):'—')}${k.bad?'<br><small class="warn">do weryfikacji</small>':k.list&&k.list.hurt&&pp!=null?`<br><small>${esc(nf(pp/k.list.hurt*100))}% urzędowej CHB</small>`:!k.list?'<br><small>poza obwieszczeniem</small>':''}</span></button>`}).join('')}</div>`;
   for(const b of $('card').querySelectorAll('.skus button'))b.onclick=()=>{st.e=b.dataset.e;$('fSku').value=st.e;render()};
-  $('title').textContent=s.bad?`${p.brand}, ${s.pack||'opakowanie'}: brak wiarygodnej CHB efektywnej`:lp!=null?`${p.brand}: ${zl(lp)} za ${s.pack||'opakowanie'}, CHB efektywna (${D.PL[li]})`:`${p.brand}: ${p.cena[li]!=null?nf(p.cena[li],p.cena[li]<10?4:2)+' zł za '+u:'brak ceny'}, cena efektywna NFZ`;
+  $('title').textContent=lp!=null?`${p.brand}: ${zl(lp)}${s.bad?' (do weryfikacji)':''} za ${s.pack||'opakowanie'}, CHB efektywna (${D.PL[li]})`:`${p.brand}: ${p.cena[li]!=null?nf(p.cena[li],p.cena[li]<10?4:2)+' zł za '+u:'brak ceny'}, cena efektywna NFZ`;
   if(!fig.isConnected){$('pBody').innerHTML='';$('pBody').append(fig)}
   refs=[];const est=s.one?'cena dokładna (jeden EAN substancji)':'ta sama cena za jednostkę dla wszystkich opakowań substancji';
   const noMg=!s.mg;
@@ -207,11 +207,11 @@ function render(){
       $('pBody').innerHTML=`<div class="msg">Nie udało się odczytać zawartości opakowania w jednostce NFZ (${esc(u)}), więc nie porównujemy CHB efektywnej z obwieszczeniem. UCZ: ${esc(zl(L.urz))}, urzędowa CHB (maks.): ${esc(zl(L.hurt))}, limit: ${esc(zl(L.lim))}.</div>`;return renderLow(p,s)}
     series=packPrice(p,s);refs=[{v:L.hurt,n:'urzędowa CHB (maks.)',c:'var(--ink)',da:'6 5'}];if(L.lim&&L.lim<L.hurt-0.05)refs.push({v:L.lim,n:'limit',c:'var(--c6)',da:'2 4'});
     $('pTitle').textContent='CHB efektywna wobec urzędowej CHB (maks.), za opakowanie';
-    $('pSub').textContent=`Urzędowa CHB (maks.) ${zl(L.hurt)}${L.lim&&L.lim<L.hurt-0.05?', limit '+zl(L.lim):', limit równy cenie'} · UCZ ${zl(L.urz)}${s.bad?' · brak wiarygodnej CHB efektywnej':''}`;
+    $('pSub').textContent=`Urzędowa CHB (maks.) ${zl(L.hurt)}${L.lim&&L.lim<L.hurt-0.05?', limit '+zl(L.lim):', limit równy cenie'} · UCZ ${zl(L.urz)}${s.bad?' · do weryfikacji':''}`;
     $('pBig').textContent=series[li]!=null?nf(series[li]/L.hurt*100)+'%':'—';
   }else if(st.m==='year'){series=yearPrice(p,s);$('pTitle').textContent='Roczna terapia wg ChPL, CHB efektywna';$('pSub').textContent=`${p.dose||''} · ${nf(p.doseMg/s.mg,1)} opakowań rocznie · ${D.PL[li]}`;$('pBig').textContent=zl(series[li])}
   else if(noMg){series=p.cena.slice();$('pTitle').textContent=`CHB efektywna za ${u}`;$('pSub').textContent=`Zawartości opakowania nie udało się odczytać z obwieszczenia · ${D.PL[li]}`;$('pBig').textContent=p.cena[li]!=null?nf(p.cena[li],p.cena[li]<10?4:2)+' zł':'—'}
-  else{series=packPrice(p,s);$('pTitle').textContent='CHB efektywna za opakowanie';$('pSub').textContent=`${s.pack||''} · ${D.PL[li]} · ${est}${s.bad?' · brak wiarygodnej ceny: NFZ podaje zużycie tylko dla całej substancji, a dla tego opakowania wynik odbiega od urzędowej CHB (poniżej 12% albo powyżej 140%)':''}`;$('pBig').textContent=zl(series[li])}
+  else{series=packPrice(p,s);$('pTitle').textContent='CHB efektywna za opakowanie';$('pSub').textContent=`${s.pack||''} · ${D.PL[li]} · ${est}${s.bad?' · do weryfikacji: NFZ podaje zużycie tylko dla całej substancji, a dla tego opakowania wynik odbiega od urzędowej CHB (poniżej 12% albo powyżej 140%)':''}`;$('pBig').textContent=zl(series[li])}
   $('leg').innerHTML=`<span><i></i>CHB efektywna (NFZ)</span>`+refs.map(r=>`<span><i class="${r.n==='limit'?'l':'d'}"></i>${esc(r.n)} (obwieszczenie od 1.10.2026)</span>`).join('');
   draw();renderLow(p,s);
 }
