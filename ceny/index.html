@@ -116,7 +116,7 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding:16px 0 24px;font
       <p><b>Dlaczego cena jest półroczna.</b> Zużycie w jednostkach NFZ publikuje tylko w tabeli IV.3.2 za I półrocze i cały rok. Refundację na EAN publikuje co miesiąc, więc refundacja i koszt na pacjenta są kwartalne, a w ostatnich miesiącach miesięczne.</p>
       <p><b>Ceny z obwieszczenia</b> MZ od 1.10.2026 (część B): UCZ (urzędowa cena zbytu, netto, cena „z listy”), urzędowa CHB (maks.), czyli UCZ z urzędową marżą hurtową i VAT, oraz limit finansowania. Urzędowa CHB (maks.) jest na wykresie linią odniesienia. Gdy limit jest niższy od niej, NFZ płaci najwyżej limit.</p>
       <p><b>Zawartość opakowania</b> odczytujemy automatycznie z nazwy i opakowania w obwieszczeniu. Gdy CHB efektywna wychodzi poniżej 12% albo powyżej 140% urzędowej CHB (maks.), opakowanie jest oznaczone „do weryfikacji”: zwykle moce mają płaską cenę, substancja ma tanie generyki obok drogiej postaci albo zużycie w IV.3.2 jest podane w innej jednostce.</p>
-      <p><b>Roczna terapia</b> = dawka roczna wg ChPL ÷ zawartość opakowania × CHB efektywna. Dawkowanie jest na razie uzupełnione dla leków programu B.6 (dorosły 70 kg, leczenie ciągłe przez 12 miesięcy).</p>
+      <p><b>Koszt terapii wg ChPL</b> = dawka wg ChPL w jednostkach NFZ × CHB efektywna za jednostkę. Schematy są w osobnym pliku <a href="dawkowanie.csv">dawkowanie.csv</a> (jeden wiersz na substancję), więc zmiana ceny nie wymaga ich przeliczania. Leczenie ciągłe: dawka podtrzymująca na 12 miesięcy; kursy o określonej długości i terapie jednorazowe: dawka na całe leczenie. Założenia: dorosły 70 kg i 1,8 m², chyba że schemat mówi inaczej (np. dziecko). Schematy są do weryfikacji z aktualną ChPL.</p>
       <p><b>Koszt praktyczny</b> = refundacja z 4 kwartałów ÷ pacjenci z tego samego okna ICD-10 × EAN. Pacjent liczony jest raz na ośrodek i rozpoznanie, więc liczba może być lekko zawyżona, a koszt zaniżony.</p>
       <p><b>II półrocze 2024</b> wychodzi o ok. 8% taniej prawie dla wszystkich substancji; to najpewniej efekt danych NFZ.</p>
     </div>
@@ -133,6 +133,9 @@ const zl=v=>v==null||!isFinite(v)?'—':nf(v,v<100?2:0)+' zł';
 const kzl=v=>v==null?'—':Math.abs(v)>=1e6?nf(v/1e6,2)+' mln zł':Math.abs(v)>=1e3?nf(v/1e3,0)+' tys. zł':nf(v)+' zł';
 let D;
 try{D=await (await fetch('data.json',{cache:'no-cache'})).json()}catch(e){$('title').textContent='Nie udało się wczytać danych.';return}
+/* Dawkowanie wg ChPL trzymamy osobno (dawkowanie.csv): koszt terapii = cena za jednostkę × dawka, liczony w przeglądarce. */
+try{const t=await (await fetch('dawkowanie.csv',{cache:'no-cache'})).text();const L=t.trim().split(/\r?\n/);const H=L[0].split(';');const DZ={};for(const l of L.slice(1)){const f=l.split(';');const o={};H.forEach((h,i)=>o[h]=f[i]);DZ[o.kod]=o}
+  for(const p of D.prods){const o=DZ[p.kod];if(o&&+o.dawka_rok>0){p.doseMg=+o.dawka_rok;p.dose=o.schemat;p.doseTyp=o.typ}}}catch(e){}
 $('src').textContent=D.meta.ref+' · '+D.meta.obw;
 $('strip').textContent='Dane: '+[D.meta.ref,D.meta.iv32,D.meta.obw,D.meta.icd].join(' · ')+'.';
 const prods=D.prods;
@@ -142,7 +145,8 @@ const inProg=(p,g)=>g==='*'||p.progs.some(x=>x.p===g);
 const prod=()=>prods.find(p=>p.id===st.p);
 const sku=()=>prod().skus.find(s=>s.ean===st.e)||prod().skus[0];
 const packPrice=(p,s)=>p.cena.map(c=>c!=null&&s.mg?c*s.mg:null);
-const yearPrice=(p,s)=>p.doseMg&&s.mg?packPrice(p,s).map(v=>v==null?null:v*p.doseMg/s.mg):p.cena.map(()=>null);
+const yearPrice=(p,s)=>p.doseMg?p.cena.map(c=>c==null?null:c*p.doseMg):p.cena.map(()=>null);
+const typLbl=p=>p.doseTyp==='K'?'cała terapia':p.doseTyp==='J'?'jednorazowo':'rocznie';
 const lastPack=(p,s)=>packPrice(p,s)[lastIdx(p.cena)];
 const unitName=u=>({'1 MG':'mg','1 MCG':'µg','0.001 MG':'µg','1 J.M.':'j.m.','1 J.':'j.','1 G':'g','1 ML':'ml','1000 J.M.':'tys. j.m.'})[u]||u.replace(/^1 /,'').toLowerCase();
 try{const h=decodeURIComponent(location.hash.slice(1)).split('/');if(h[0])st.g=h[0];if(h[1])st.p=h[1]}catch(e){}
@@ -180,7 +184,7 @@ new ResizeObserver(draw).observe(fig);
 
 function render(){
   const p=prod();if(!p)return;const s=sku();const L=s.list;const li=lastIdx(p.cena);const lp=lastPack(p,s);const u=unitName(p.unit);
-  const yb=$('seg').querySelector('[data-m=year]');yb.disabled=!(p.doseMg&&s.mg);if(yb.disabled&&st.m==='year')st.m='eff';
+  const yb=$('seg').querySelector('[data-m=year]');yb.disabled=!p.doseMg;if(yb.disabled&&st.m==='year')st.m='eff';
   for(const b of $('seg').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.m===st.m));
   const vTot=p.skus.reduce((a,k)=>a+k.v.at(-1),0);
   $('card').innerHTML=`<h2>${esc(p.brand)}</h2><p class="sub">${esc(p.lat)}${p.form?' · '+esc(p.form):''}</p>
@@ -192,7 +196,7 @@ function render(){
    ${L&&L.lim&&L.lim<L.hurt-0.05?`<dt>Limit finansowania</dt><dd>${esc(zl(L.lim))}</dd>`:''}
    ${L&&L.progs.length?`<dt>Programy wg obwieszczenia</dt><dd>${esc(L.progs.join(', '))}</dd>`:''}
    <dt>Refundacja, IX 2026</dt><dd>${esc(kzl(vTot))}</dd>
-   ${p.dose?`<dt>Dawkowanie wg ChPL</dt><dd>${esc(p.dose)}</dd>`:''}</dl>
+   ${p.dose?`<dt>Dawkowanie wg ChPL</dt><dd>${esc(p.dose)}</dd>`:''}${p.doseMg&&p.cena[lastIdx(p.cena)]!=null?`<dt>Koszt terapii wg ChPL (${esc(typLbl(p))})</dt><dd>${esc(zl(p.cena[lastIdx(p.cena)]*p.doseMg))}</dd>`:''}</dl>
    <h3>Programy z tą substancją (osoby, ostatnie półrocze)</h3>
    <div class="progs">${p.progs.map(g=>`<span class="chip${g.p===st.g?' on':''}" title="${esc(g.n)}">${esc(g.p)} · ${esc(nf(g.os))}</span>`).join('')||'<span class="sub">brak danych</span>'}</div>
    <h3>Opakowania</h3><div class="skus">${p.skus.map(k=>{const pp=lastPack(p,k);return `<button data-e="${esc(k.ean)}" aria-pressed="${k.ean===s.ean}"><span>${esc(k.pack||'opakowanie')}<br><small>${esc(String(k.n).split(/,\s/).at(-1))} · EAN ${esc(k.ean)}</small></span><span class="num">${esc(pp!=null?zl(pp):'—')}${k.bad?'<br><small class="warn">do weryfikacji</small>':k.list&&k.list.hurt&&pp!=null?`<br><small>${esc(nf(pp/k.list.hurt*100))}% urzędowej CHB</small>`:!k.list?'<br><small>poza obwieszczeniem</small>':''}</span></button>`}).join('')}</div>`;
@@ -210,7 +214,7 @@ function render(){
     $('pTitle').textContent='CHB efektywna wobec urzędowej CHB (maks.), za opakowanie';
     $('pSub').textContent=`Urzędowa CHB (maks.) ${zl(L.hurt)}${L.lim&&L.lim<L.hurt-0.05?', limit '+zl(L.lim):', limit równy cenie'} · UCZ ${zl(L.urz)}${s.bad?' · do weryfikacji':''}`;
     $('pBig').textContent=series[li]!=null?nf(series[li]/L.hurt*100)+'%':'—';
-  }else if(st.m==='year'){series=yearPrice(p,s);$('pTitle').textContent='Roczna terapia wg ChPL, CHB efektywna';$('pSub').textContent=`${p.dose||''} · ${nf(p.doseMg/s.mg,1)} opakowań rocznie · ${D.PL[li]}`;$('pBig').textContent=zl(series[li])}
+  }else if(st.m==='year'){series=yearPrice(p,s);$('pTitle').textContent=(p.doseTyp==='K'?'Koszt całej terapii':p.doseTyp==='J'?'Koszt jednorazowej terapii':'Roczna terapia')+' wg ChPL, CHB efektywna';$('pSub').textContent=`${p.dose||''}${s.mg?` · ${nf(p.doseMg/s.mg,1)} opakowań${p.doseTyp==='C'?' rocznie':''}`:''} · ${D.PL[li]}`;$('pBig').textContent=zl(series[li])}
   else if(noMg){series=p.cena.slice();$('pTitle').textContent=`CHB efektywna za ${u}`;$('pSub').textContent=`Zawartości opakowania nie udało się odczytać z obwieszczenia · ${D.PL[li]}`;$('pBig').textContent=p.cena[li]!=null?nf(p.cena[li],p.cena[li]<10?4:2)+' zł':'—'}
   else{series=packPrice(p,s);$('pTitle').textContent='CHB efektywna za opakowanie';$('pSub').textContent=`${s.pack||''} · ${D.PL[li]} · ${est}${s.bad?' · do weryfikacji: NFZ podaje zużycie tylko dla całej substancji, a dla tego opakowania wynik odbiega od urzędowej CHB (poniżej 12% albo powyżej 140%)':''}`;$('pBig').textContent=zl(series[li])}
   $('leg').innerHTML=`<span><i></i>CHB efektywna (NFZ)</span>`+refs.map(r=>`<span><i class="${r.n==='limit'?'l':'d'}"></i>${esc(r.n)} (obwieszczenie od 1.10.2026)</span>`).join('');
@@ -228,7 +232,7 @@ function renderLow(p,s){
   const hm=x=>2*x.v[0]*x.v[1]/(x.v[0]+x.v[1]);
   const teor=yearPrice(p,s)[lastIdx(p.cena)];
   $('cRows').innerHTML=(c.length?c.map((x,i)=>`<div class="r${i===c.length-1?' last':''}"><span>do ${esc(x.l)}</span><div class="rng"><i style="left:${x.v[0]/cm*100}%;width:${(x.v[1]-x.v[0])/cm*100}%"></i><b style="left:${hm(x)/cm*100}%"></b></div><span class="num">${esc(kzl(hm(x)))}</span></div>`).join(''):'<p class="sub">Brak danych o pacjentach dla tego produktu.</p>')+
-   (teor!=null?`<p class="sub" style="margin-top:8px">Teoretycznie wg ChPL przy ciągłym leczeniu: ${esc(zl(teor))} rocznie.</p>`:'');
+   (teor!=null?`<p class="sub" style="margin-top:8px">Teoretycznie wg ChPL: ${esc(zl(teor))} ${p.doseTyp==='K'?'za całą terapię':p.doseTyp==='J'?'za jednorazową terapię':'rocznie przy ciągłym leczeniu'}.</p>`:'');
 }
 $('fProg').value=st.g;fillProd();render();
 })();

@@ -1,0 +1,302 @@
+kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
+5.08.09.0000148;Pembrolizumab;1 MG;3476;C;200 mg co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000109;Niwolumab;1 MG;6257;C;240 mg co 2 tyg. (albo 480 mg co 4 tyg.);wg ChPL, do weryfikacji
+5.08.09.0000261;Daratumumabum;1 MG;23470;C;"1800 mg s.c. co 4 tyg. (podtrzymanie; w 1. roku: co tydz. przez 8 tyg., co 2 tyg. do 24. tyg.)";wg ChPL, do weryfikacji
+5.08.09.0000224;Ivacaftorum, Tezacaftorum, Elexacaftorum;1 MG;164250;C;2 tabl. 75/50/100 mg rano (+ iwakaftor 150 mg wieczorem osobno), ≥12 lat;wg ChPL, do weryfikacji
+5.08.09.0000201;Olaparibum;1 MG;219000;C;300 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000131;Enzalutamidum;1 MG;58400;C;160 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000194;Durwalumab;1 MG;19554;C;1500 mg co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000166;Ribociclibum;1 MG;164304;C;600 mg/d przez 21 dni cyklu 28-dniowego;wg ChPL, do weryfikacji
+5.08.09.0000278;Ravulizumabum;1 MG;21516;C;3300 mg co 8 tyg. (60–100 kg), podtrzymanie;wg ChPL, do weryfikacji
+5.08.09.0000287;Trastuzumabum Deruxtecanum;1 MG;6570;C;5,4 mg/kg co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000157;Nusinersenum;1 MG;36;C;"12 mg co 4 mies. (podtrzymanie; w 1. roku 6 dawek)";wg ChPL, do weryfikacji
+5.08.09.0000177;Trastuzumabum Emtansinum;1 MG;4380;C;3,6 mg/kg co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000156;Atezolizumab;1 MG;20857;C;1200 mg co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000321;Vosoritidum;1 FIOL.;365;C;1 wstrzyknięcie (fiolka) dziennie, dziecko;wg ChPL, do weryfikacji
+5.08.09.0000247;Ofatumumabum;1 MG;240;C;20 mg raz w miesiącu (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000234;Upadacitinibum;1 MG;5475;C;"15 mg raz dziennie (RZS/ŁZS; w CU/ChLC podtrzymanie 15–30 mg)";wg ChPL, do weryfikacji
+5.08.09.0000173;Ocrelizumabum;1 MG;1200;C;600 mg i.v. co 6 mies.;wg ChPL, do weryfikacji
+5.08.09.0000226;Axicabtagene Ciloleucel;1 WOR.;1;J;jednorazowy wlew CAR-T;wg ChPL, do weryfikacji
+5.08.09.0000351;Trastuzumabum, Pertuzumabum;1 MG;20856;C;600/600 mg s.c. co 3 tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000158;Venetoclaxum;1 MG;146000;C;400 mg raz dziennie (po zwiększaniu dawki);wg ChPL, do weryfikacji
+5.08.09.0000272;Zanubrutinibum;1 MG;116800;C;320 mg dziennie;wg ChPL, do weryfikacji
+5.08.09.0000255;Acalabrutinibum;1 MG;73000;C;100 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000133;Ozymertynib;1 MG;29200;C;80 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000362;Risdiplamum;1 MG;1825;C;5 mg raz dziennie (≥2 lata, ≥20 kg);wg ChPL, do weryfikacji
+5.08.09.0000120;Ruxolitinibum;1 MG;14600;C;20 mg 2× dziennie (mielofibroza);wg ChPL, do weryfikacji
+5.08.09.0000155;Sekukinumab;1 MG;3912;C;300 mg co 4 tyg. (podtrzymanie, łuszczyca);wg ChPL, do weryfikacji
+5.08.09.0000212;Dupilumabum;1 MG;7821;C;300 mg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000056;Somatropinum;1 MG;365;C;0,033 mg/kg/d, dziecko 30 kg (ok. 1 mg/d);wg ChPL, do weryfikacji
+5.08.09.0000219;Apalutamidum;1 MG;87600;C;240 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000182;Abemaciclibum;1 MG;109500;C;150 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000191;Ivacaftorum;1 MG;109500;C;150 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000032;Immunoglobulinum Humanum;1 MG;365120;C;0,4 g/kg co 4 tyg. (niedobory odporności);wg ChPL, do weryfikacji
+5.08.09.0000113;Pertuzumabum;1 MG;7300;C;420 mg co 3 tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000145;Cabozantinibum;1 MG;21900;C;60 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000095;Afliberceptum;1 MG;13;C;2 mg co 8 tyg. (do oka);wg ChPL, do weryfikacji
+5.08.09.0000239;Onasemnogenum Abeparvovecum;1 OP.;1;J;jednorazowe podanie terapii genowej;wg ChPL, do weryfikacji
+5.08.09.0000211;Cemiplimab;1 MG;6083;C;350 mg co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000129;Ibrutinibum;1 MG;153300;C;420 mg raz dziennie (PBL);wg ChPL, do weryfikacji
+5.08.09.0000348;Mirvetuximabum Soravtansinum;1 FIOL.;87;C;6 mg/kg AIBW co 3 tyg. (ok. 420 mg = 5 fiolek po 100 mg);wg ChPL, do weryfikacji
+5.08.09.0000197;Avelumabum;1 MG;20856;C;800 mg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000227;Polatuzumabum Vedotinum;1 MG;756;K;1,8 mg/kg co 3 tyg., 6 cykli;wg ChPL, do weryfikacji
+5.08.09.0000143;Nintedanibum;1 MG;109500;C;150 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000187;Guselkumabum;1 MG;652;C;100 mg co 8 tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000170;Benralizumabum;1 MG;196;C;30 mg co 8 tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000066;Treprostynilum;1 MG;1472;C;ok. 40 ng/kg/min s.c./i.v. w ciągłym wlewie;wg ChPL, do weryfikacji
+5.08.09.0000221;Darolutamidum;1 MG;438000;C;600 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000284;Burosumabum;1 MG;913;C;1 mg/kg co 4 tyg. (dorosły);wg ChPL, do weryfikacji
+5.08.09.0000165;Palbociclibum;1 MG;34230;C;125 mg/d przez 21 dni cyklu 28-dniowego;wg ChPL, do weryfikacji
+5.08.09.0000189;Risankizumabum;1 MG;652;C;150 mg co 12 tyg. (łuszczyca);wg ChPL, do weryfikacji
+5.08.09.0000174;Trifluridinum, Tipiracilum;1 MG;16430;C;35 mg/m² 2× dziennie, dni 1–5 i 8–12 cyklu 28-dniowego (dawka triflurydyny);wg ChPL, do weryfikacji
+5.08.09.0000263;Bimekizumabum;1 MG;2086;C;320 mg co 8 tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000217;Niraparibum;1 MG;73000;C;200 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000151;Glecaprevirum, Pibrentasvirum;1 MG;23520;K;3 tabl. 100/40 mg dziennie przez 8 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000292;Selumetinibum;1 MG;18250;C;25 mg/m² 2× dziennie, dziecko 1 m²;wg ChPL, do weryfikacji
+5.08.09.0000085;Golimumabum;1 MG;600;C;50 mg raz w miesiącu;wg ChPL, do weryfikacji
+5.08.09.0000132;Mepolizumabum;1 MG;1304;C;100 mg co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000332;Farycymab;1 MG;36;C;6 mg do oka, ok. 6 iniekcji w roku;wg ChPL, do weryfikacji
+5.08.09.0000137;Immunoglobulinum Humanum Subcutaneum;1 MG;365120;C;0,4 g/kg na 4 tyg. podawane s.c. (niedobory odporności);wg ChPL, do weryfikacji
+5.08.09.0000070;Certolizumabum Pegol;1 MG;5214;C;200 mg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000107;Brentuximabum Vedotinum;1 MG;2190;C;1,8 mg/kg co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000303;Tafamidisum;1 MG;22265;C;61 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000274;Brexucabtagene Autoleucel;1 WOR.;1;J;jednorazowy wlew CAR-T;wg ChPL, do weryfikacji
+5.08.09.0000153;Ixekizumabum;1 MG;1043;C;80 mg co 4 tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000298;Emicizumabum;1 MG;5475;C;1,5 mg/kg co tydz. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000135;Tocilizumabum;1 MG;8447;C;162 mg s.c. co tydz.;wg ChPL, do weryfikacji
+5.08.09.0000086;Ipilimumab;1 MG;608;C;1 mg/kg co 6 tyg. (z niwolumabem);wg ChPL, do weryfikacji
+5.08.09.0000218;Givosiranum;1 FIOL.;12;C;2,5 mg/kg co miesiąc (1 fiolka 189 mg);wg ChPL, do weryfikacji
+5.08.09.0000296;Tezepelumabum;1 MG;2738;C;210 mg co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000150;Sofosbuvirum, Velpatasvirum;1 MG;42000;K;1 tabl. 400/100 mg dziennie przez 12 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000110;Obinutuzumabum;1 MG;8000;K;1000 mg: dni 1, 8, 15 cyklu 1 i dzień 1 cykli 2–6 (PBL);wg ChPL, do weryfikacji
+5.08.09.0000251;Sacituzumabum Govitecanum;1 MG;24332;C;10 mg/kg w dniach 1 i 8 cyklu 21-dniowego;wg ChPL, do weryfikacji
+5.08.09.0000147;Vedolizumabum;1 MG;1956;C;300 mg i.v. co 8 tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000305;Foslevodopum + Foscarbidopum;1 MG;919800;C;ok. 10 ml/d w ciągłym wlewie s.c. (240+12 mg/ml);wg ChPL, do weryfikacji
+5.08.09.0000031;Imiglucerasum;1 J.M.;109500;C;60 j./kg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000186;Enkorafenib;1 MG;164250;C;450 mg raz dziennie (czerniak);wg ChPL, do weryfikacji
+5.08.09.0000275;Dostarlimabum;1 MG;8690;C;1000 mg co 6 tyg. (po 4 dawkach 500 mg co 3 tyg.);wg ChPL, do weryfikacji
+5.08.09.0000299;Mavacamtenum;1 MG;1825;C;5 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000100;Dabrafenibum;1 MG;109500;C;150 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000140;Trastuzumabum;1 MG;10428;C;600 mg s.c. co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000285;Enfortumabum Vedotini;1 MG;3042;C;1,25 mg/kg w dniach 1 i 8 cyklu 21-dniowego (z pembrolizumabem);wg ChPL, do weryfikacji
+5.08.09.0000259;Luspaterceptum;1 MG;1217;C;1 mg/kg co 3 tyg. (dawka początkowa);wg ChPL, do weryfikacji
+5.08.09.0000338;Omaveloxolonum;1 MG;54750;C;150 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000306;Asfotasum Alfa;1 FIOL.;156;C;2 mg/kg 3× w tyg., dziecko 20 kg (1 fiolka 40 mg na podanie);wg ChPL, do weryfikacji
+5.08.09.0000322;Efgartigimod Alfa;1 FIOL.;32;C;10 mg/kg co tydz. ×4 (cykl), ok. 4 cykle w roku, 2 fiolki 400 mg na podanie;wg ChPL, do weryfikacji
+5.08.09.0000103;Riociguatum;1 MG;2738;C;2,5 mg 3× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000073;Ustekinumabum;1 MG;587;C;90 mg s.c. co 8 tyg. (choroby zapalne jelit);wg ChPL, do weryfikacji
+5.08.09.0000018;Etanerceptum;1 MG;2607;C;50 mg co tydz.;wg ChPL, do weryfikacji
+5.08.09.0000205;Lanadelumabum;1 MG;7821;C;300 mg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000248;Ozanimodum;1 MG;336;C;0,92 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000252;Satralizumabum;1 MG;1565;C;120 mg co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000023;Factor Viii Coagulationis Humanus Recombinate;1 J.M.;273000;C;profilaktyka 25 j./kg 3× w tyg.;wg ChPL, do weryfikacji
+5.08.09.0000295;Olipudaza Alfa;1 MG;5475;C;3 mg/kg co 2 tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000232;Letermovir;1 MG;48000;K;480 mg raz dziennie przez 100 dni;wg ChPL, do weryfikacji
+5.08.09.0000190;Romiplostimum;1 MCG;10950;C;ok. 3 µg/kg co tydz.;wg ChPL, do weryfikacji
+5.08.09.0000253;Siponimodum;1 MG;730;C;2 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000283;Asciminibum;1 MG;29200;C;40 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000215;Tyldrakizumabum;1 MG;435;C;100 mg co 12 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000028;Idursulfasum;1 MG;782;C;0,5 mg/kg co tydz., dziecko 30 kg;wg ChPL, do weryfikacji
+5.08.09.0000342;Ocrelizumabum;1 MG;1840;C;920 mg s.c. co 6 mies.;wg ChPL, do weryfikacji
+5.08.09.0000171;Cladribinum;1 MG;245;K;3,5 mg/kg na cały kurs (2 lata);wg ChPL, do weryfikacji
+5.08.09.0000108;Dimethylis Fumaras;1 MG;175200;C;240 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000304;Tebentafuspum;1 FIOL.;52;C;68 µg co tydz. (1 fiolka 100 µg);wg ChPL, do weryfikacji
+5.08.09.0000245;Lutetium (177lu) Oxodotreotidi;1 FIOL.;4;K;4 podania po 7,4 GBq co 8 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000102;Macitentanum;1 MG;3650;C;10 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000288;Avalglucosidasum Alfa;1 MG;36498;C;20 mg/kg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000241;Risdiplamum;1 MG;913;C;0,25 mg/kg/d, dziecko 10 kg;wg ChPL, do weryfikacji
+5.08.09.0000237;Gilteritinibi Fumaras;1 MG;43800;C;120 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000162;Karfilzomib;1 MG;3800;C;27 mg/m² w dniach 1, 2, 8, 9, 15, 16 cyklu 28-dniowego (KRd);wg ChPL, do weryfikacji
+5.08.09.0000068;Omalizumabum;1 MG;3912;C;300 mg co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000309;Glofitamabum;1 MG;342;K;2,5 i 10 mg (zwiększanie), potem 30 mg co 3 tyg., łącznie 12 cykli;wg ChPL, do weryfikacji
+5.08.09.0000349;Momelotinibum;1 MG;73000;C;200 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000001;Adalimumabum;1 MG;1043;C;40 mg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000193;Selexipagum;1 MCG;876000;C;1200 µg 2× dziennie (dawka indywidualna 200–1600 µg 2× dziennie);wg ChPL, do weryfikacji
+5.08.09.0000347;Fruquintinibum;1 MG;1369;C;5 mg/d przez 21 dni cyklu 28-dniowego;wg ChPL, do weryfikacji
+5.08.09.0000311;Teclistamabum;1 MG;4095;C;1,5 mg/kg co tydz., po 6 mies. co 2 tyg. u odpowiadających;wg ChPL, do weryfikacji
+5.08.09.0000199;Midostaurinum;1 MG;8400;K;50 mg 2× dziennie w dniach 8–21, 6 cykli (indukcja i konsolidacja AML);wg ChPL, do weryfikacji
+5.08.09.0000289;Cannabidiolum;1 MG;73000;C;10 mg/kg/d, dziecko 20 kg;wg ChPL, do weryfikacji
+5.08.09.0000062;Toxinum Botulinicum Typum a ad Iniectabile a 100;1 J.M.;1200;C;300 j. co 12 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000256;Avatrombopag;1 MG;7300;C;20 mg raz dziennie (ITP);wg ChPL, do weryfikacji
+5.08.09.0000127;Levodopum, Carbidopum;1 MG;547500;C;ok. 60 ml żelu dziennie (20+5 mg/ml);wg ChPL, do weryfikacji
+5.08.09.0000297;Natalizumabum;1 MG;3912;C;300 mg s.c. co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000328;Talquetamabum;1 MG;1460;C;0,8 mg/kg co 2 tyg. (po zwiększaniu dawki);wg ChPL, do weryfikacji
+5.08.09.0000271;Tucatinibum;1 MG;219000;C;300 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000307;Caplacizumabum;1 MG;400;K;10 mg dziennie przez ok. 40 dni;wg ChPL, do weryfikacji
+5.08.09.0000260;Vedolizumabum;1 MG;2816;C;108 mg s.c. co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000325;Elranatamabum;1 MG;2888;C;76 mg co tydz., od 25. tyg. co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000167;Baricitinibum;1 MG;1460;C;4 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000291;Odevixibatum;1 MCG;657000;C;120 µg/kg/d, dziecko 15 kg;wg ChPL, do weryfikacji
+5.08.09.0000339;Ripretinibum;1 MG;54750;C;150 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000244;Inclisiranum;1 MG;568;C;284 mg co 6 mies. (w 1. roku 3 dawki);wg ChPL, do weryfikacji
+5.08.09.0000159;Alektynib;1 MG;438000;C;600 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000360;Sotatercept;1 FIOL.;17;C;0,7 mg/kg co 3 tyg. (1 fiolka 60 mg);wg ChPL, do weryfikacji
+5.08.09.0000359;Sotatercept;1 AMP.-STRZ.;17;C;0,7 mg/kg co 3 tyg. (1 zestaw 60 mg);wg ChPL, do weryfikacji
+5.08.09.0000231;Fremanezumabum;1 MG;2700;C;225 mg co miesiąc;wg ChPL, do weryfikacji
+5.08.09.0000267;Filgotinibum;1 MG;73000;C;200 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000142;Eltrombopagum;1 MG;18250;C;50 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000040;Interferonum Beta-1b;0.001 MG;45625;C;250 µg co drugi dzień;wg ChPL, do weryfikacji
+5.08.09.0000250;Ramucirumabum;1 MG;14600;C;8 mg/kg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000341;Ublituximabum;1 MG;900;C;450 mg co 24 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000281;Sotorasib;1 MG;350400;C;960 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000204;Lorlatynib;1 MG;36500;C;100 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000277;Pegcetakoplan;1 MG;112622;C;1080 mg 2× w tyg.;wg ChPL, do weryfikacji
+5.08.09.0000327;Rucaparibum;1 MG;438000;C;600 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000072;Tocilizumabum;1 MG;7302;C;8 mg/kg i.v. co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000164;Agalsidasum Beta;1 MG;1825;C;1 mg/kg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000063;Toxinum Botulinicum Typum a ad Iniectabile a 500;1 J.M.;4000;C;1000 j. co 12 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000160;Blinatumomabum;1 MCG;3136;K;28 µg/d w ciągłym wlewie 28 dni, 4 cykle;wg ChPL, do weryfikacji
+5.08.09.0000350;Tofersenum;1 MG;1304;C;100 mg co 28 dni (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000185;Dinutuximabum Beta;1 MG;350;K;10 mg/m²/d przez 10 dni, 5 cykli, dziecko 0,7 m²;wg ChPL, do weryfikacji
+5.08.09.0000315;Ivosidenibum;1 MG;182500;C;500 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000273;Anifrolumabum;1 MG;3912;C;300 mg co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000163;Agalsidasum Alfa;1 MG;365;C;0,2 mg/kg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000121;Vismodegibum;1 MG;54750;C;150 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000152;Alirocumabum;1 MG;3911;C;150 mg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000043;Laronidasum;1 J.M.;104280;C;100 j./kg co tydz., dziecko 20 kg;wg ChPL, do weryfikacji
+5.08.09.0000230;Fedratinibum;1 MG;146000;C;400 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000286;Tralokinumabum;1 MG;7821;C;300 mg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000188;Ponatinibum;1 MG;16425;C;45 mg raz dziennie (dawka początkowa);wg ChPL, do weryfikacji
+5.08.09.0000301;Mosunetuzumabum;1 MG;303;K;1, 2 i 60 mg w cyklu 1, 60 mg w cyklu 2, 30 mg w cyklach 3–8;wg ChPL, do weryfikacji
+5.08.09.0000172;Evolocumabum;1 MG;3650;C;140 mg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000168;Tofacitinibum;1 MG;3650;C;5 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000183;Binimetynib;1 MG;32850;C;45 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000203;Dexamethasonum;1 MCG;1400;C;1 implant 700 µg co 6 mies.;wg ChPL, do weryfikacji
+5.08.09.0000257;Elotuzumabum;1 MG;21000;C;10 mg/kg co tydz. w cyklach 1–2, potem 20 mg/kg co 4 tyg. (EPd);wg ChPL, do weryfikacji
+5.08.09.0000038;Interferonum Beta 1a a 30 Mcg;0.001 MG;1564;C;30 µg co tydz.;wg ChPL, do weryfikacji
+5.08.09.0000178;Eliglustatum;1 MG;61320;C;84 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000294;Nivolumabum + Relatlimab;1 MG;8346;C;480/160 mg co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000268;Tafasitamabum;1 MG;27720;C;12 mg/kg: 5 dawek w cyklu 1, co tydz. w cyklach 2–3, potem co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000249;Ponesimodum;1 MG;7300;C;20 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000087;Velaglucerasum Alfa;1 J.;109500;C;60 j./kg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000207;Tisagenlecleucelum;1 ZEST.;1;J;jednorazowy wlew CAR-T;wg ChPL, do weryfikacji
+5.08.09.0000336;Lebrikizumabum;1 MG;3260;C;250 mg co 4 tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000330;Vutrisiranum;1 MG;100;C;25 mg co 3 mies.;wg ChPL, do weryfikacji
+5.08.09.0000033;Infliximabum;1 MG;2282;C;5 mg/kg i.v. co 8 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000344;Capivasertibum;1 MG;166848;C;400 mg 2× dziennie, 4 dni leczenia i 3 dni przerwy;wg ChPL, do weryfikacji
+5.08.09.0000093;Epoprostenolum;1 MG;1104;C;ok. 30 ng/kg/min w ciągłym wlewie i.v.;wg ChPL, do weryfikacji
+5.08.09.0000308;Epcoritamabum;1 MG;1248;C;48 mg: co tydz. w cyklach 1–3, co 2 tyg. w cyklach 4–9, potem co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000266;Azacitidine;1 MG;54768;C;300 mg/d w dniach 1–14 cyklu 28-dniowego;wg ChPL, do weryfikacji
+5.08.09.0000300;Mogamulizumabum;1 MG;1820;C;1 mg/kg co tydz. w cyklu 1, potem co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000080;Natalizumabum;1 MG;3912;C;300 mg i.v. co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000314;Fenfluraminum;1 MG;5110;C;0,7 mg/kg/d, dziecko 20 kg;wg ChPL, do weryfikacji
+5.08.09.0000340;Ritlecitinibum;1 MG;18250;C;50 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000192;Migalastatum;1 MG;22448;C;123 mg co drugi dzień;wg ChPL, do weryfikacji
+5.08.09.0000225;Lumasiranum;1 FIOL.;4;C;3 mg/kg co 3 mies., dziecko 20 kg (1 fiolka na podanie);wg ChPL, do weryfikacji
+5.08.09.0000323;Mirikizumabum;1 MG;2608;C;200 mg s.c. co 4 tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000011;Cinacalcetum;1 MG;21900;C;60 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000214;Tolvaptanum;1 MG;43800;C;90 mg rano + 30 mg po 8 godz.;wg ChPL, do weryfikacji
+5.08.09.0000146;Pasireotidum;1 MG;522;C;40 mg LAR co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000048;Palivizumabum;1 MG;375;K;15 mg/kg co miesiąc, 5 dawek w sezonie, niemowlę 5 kg;wg ChPL, do weryfikacji
+5.08.09.0000354;Infliximabum;1 MG;3128;C;120 mg s.c. co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000021;Factor ix Coagulationis Humanus Recombinate;1 J.M.;182490;C;profilaktyka 50 j./kg co tydz.;wg ChPL, do weryfikacji
+5.08.09.0000169;Ustekinumabum;1 MG;390;K;jednorazowa indukcja i.v. ok. 6 mg/kg (3 fiolki 130 mg);wg ChPL, do weryfikacji
+5.08.09.0000270;Isatuximabum;1 MG;19600;C;10 mg/kg co tydz. w cyklu 1, potem co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000310;Somatrogonum;1 MG;1032;C;0,66 mg/kg co tydz., dziecko 30 kg;wg ChPL, do weryfikacji
+5.08.09.0000117;Anakinrum;1 MG;36500;C;100 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000233;Siltuximabum;1 MG;13383;C;11 mg/kg co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000313;Canakinumabum;1 MG;3651;C;4 mg/kg co 4 tyg. (choroba Stilla);wg ChPL, do weryfikacji
+5.08.09.0000122;Trametinibum;1 MG;730;C;2 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000184;Brygatynib;1 MG;65700;C;180 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000333;Avacopanum;1 MG;21900;C;30 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000317;Mirikizumabum;1 MG;900;K;300 mg i.v. co 4 tyg., 3 dawki indukcji;wg ChPL, do weryfikacji
+5.08.09.0000269;Esketaminum;1 MG;3360;C;56–84 mg donosowo, ok. 40 sesji w roku;wg ChPL, do weryfikacji
+5.08.09.0000302;Romosozumabum;1 MG;2520;K;210 mg co miesiąc przez 12 mies.;wg ChPL, do weryfikacji
+5.08.09.0000329;Tremelimumab;1 MG;375;K;75 mg co 3 tyg., 5 dawek (z durwalumabem, rak płuca);wg ChPL, do weryfikacji
+5.08.09.0000345;Crovalimab;1 MG;8867;C;680 mg co 4 tyg. (40–100 kg);wg ChPL, do weryfikacji
+5.08.09.0000209;Amifampridinum;1 MG;21900;C;60 mg/d w dawkach podzielonych;wg ChPL, do weryfikacji
+5.08.09.0000258;Entrektynib;1 MG;219000;C;600 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000180;Pegvisomantum;1 MG;5475;C;15 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000026;Glatirameri Acetas;1 MG;6257;C;40 mg 3× w tyg.;wg ChPL, do weryfikacji
+5.08.09.0000254;Talazoparibum;1 MG;365;C;1 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000324;Budesonidum;1 MG;4400;K;16 mg raz dziennie przez 9 mies.;wg ChPL, do weryfikacji
+5.08.09.0000111;Peginterferonum Beta-1a;1 MCG;3259;C;125 µg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000149;Nintedanib;1 MG;139048;C;200 mg 2× dziennie w dniach 2–21 cyklu 21-dniowego;wg ChPL, do weryfikacji
+5.08.09.0000144;Apomorphini Hydrochloridum Hemihydricum;1 MG;27375;C;ok. 75 mg/d w ciągłym wlewie s.c.;wg ChPL, do weryfikacji
+5.08.09.0000039;Interferonum Beta 1a a 44 Mcg;0.001 MG;6883;C;44 µg 3× w tyg.;wg ChPL, do weryfikacji
+5.08.09.0000337;Maralixibatum;1 MG;2081;C;380 µg/kg/d, dziecko 15 kg;wg ChPL, do weryfikacji
+5.08.09.0000331;Voretigene Neparvovec;1 FIOL.;2;J;jednorazowo, 1 fiolka na każde oko;wg ChPL, do weryfikacji
+5.08.09.0000312;Avapritinibum;1 MG;109500;C;300 mg raz dziennie (GIST);wg ChPL, do weryfikacji
+5.08.09.0000090;Toxinum Botulinicum Typum a ad Iniectabile a 300;1 J.M.;4000;C;1000 j. co 12 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000029;Iloprostum;0.001 MG;13688;C;5 µg wziewnie ok. 7–8× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000181;Vandetanibum;1 MG;109500;C;300 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000045;Mecaserminum;1 MG;2190;C;0,12 mg/kg 2× dziennie, dziecko 25 kg;wg ChPL, do weryfikacji
+5.08.09.0000356;Iptacopan;1 MG;146000;C;200 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000280;Selpercatinibum;1 MG;116800;C;160 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000346;Danicopanum;1 MG;164250;C;150 mg 3× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000195;Inotuzumabum Ozogamicini;1 MG;11;K;1,8 mg/m² w cyklu 1, potem 1,5 mg/m², 4 cykle;wg ChPL, do weryfikacji
+5.08.09.0000076;Vemurafenibum;1 MG;700800;C;960 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000060;Tenofovirum Disoproxilum;1 MG;89425;C;245 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000198;Ixazomibum;1 MG;157;C;4 mg w dniach 1, 8, 15 cyklu 28-dniowego;wg ChPL, do weryfikacji
+5.08.09.0000179;L-karnitina;1 G;730;C;ok. 100 mg/kg/d, dziecko 20 kg (2 g/d);wg ChPL, do weryfikacji
+5.08.09.0000210;Brolucizumabum;1 MG;30;C;6 mg do oka, ok. 5 iniekcji w roku;wg ChPL, do weryfikacji
+5.08.09.0000246;Mercaptamini Hydrochloridum;1 MG;988;C;1 fiolka (5 ml, 19 mg) na 7 dni;wg ChPL, do weryfikacji
+5.08.09.0000358;Radamts13;1 FIOL.;52;C;profilaktyka 40 j./kg co 2 tyg. (2 fiolki 1500 j.);wg ChPL, do weryfikacji
+5.08.09.0000361;Tislelizumab;1 MG;3476;C;200 mg co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000242;Alpelisibum;1 MG;109500;C;300 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000316;Loncastuximabum Tesirini;1 FIOL.;19;C;0,15 mg/kg w cyklach 1–2, potem 0,075 mg/kg co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000091;Afatynib;1 MG;14600;C;40 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000175;Toxinum Botulinicum Typum a ad Iniectabile a 100 (2);1 J.;1200;C;300 j. co 12 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000094;Paricalcitolum;1 MCG;782;C;ok. 5 µg i.v. 3× w tyg. (hemodializa);wg ChPL, do weryfikacji
+5.08.09.0000236;Gemtuzumabum Ozogamicinum;1 MG;25;K;3 mg/m² (maks. 5 mg) w dniach 1, 4, 7 indukcji + 2 konsolidacje;wg ChPL, do weryfikacji
+5.08.09.0000115;Kryzotynib;1 MG;182500;C;250 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000067;Triptorelinum;1 MG;45;C;3,75 mg co miesiąc;wg ChPL, do weryfikacji
+5.08.09.0000279;Roxadustatum;1 MG;15600;C;ok. 100 mg 3× w tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000196;Ketoanalogi Aminokwasów;1 MG;3219300;C;1 tabl./5 kg/d (14 tabl. przy 70 kg);wg ChPL, do weryfikacji
+5.08.09.0000200;Sofosbuvirum, Velpatasvirum, Voxilaprevirum;1 MG;33600;K;1 tabl. dziennie przez 8 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000141;Eculizumabum;1 MG;23463;C;900 mg co 2 tyg. (podtrzymanie);wg ChPL, do weryfikacji
+5.08.09.0000092;Bexarotenum;1 MG;197100;C;300 mg/m²/d;wg ChPL, do weryfikacji
+5.08.09.0000105;Nitisinonum;1 MG;7300;C;1 mg/kg/d, dziecko 20 kg;wg ChPL, do weryfikacji
+5.08.09.0000012;Darbepoetinum Alfa;0.001 MG;1564;C;ok. 30 µg co tydz. (0,45 µg/kg);wg ChPL, do weryfikacji
+5.08.09.0000223;Ivacaftorum, Tezacaftorum;1 MG;91250;C;1 tabl. 100/150 mg rano (+ iwakaftor wieczorem osobno);wg ChPL, do weryfikacji
+5.08.09.0000363;Amivantamabum;1 FIOL.;28;C;1600 mg s.c. co tydz. ×4, potem co 2 tyg. (<80 kg);wg ChPL, do weryfikacji
+5.08.09.0000216;Etanerceptum;1 MG;2607;C;50 mg co tydz.;wg ChPL, do weryfikacji
+5.08.09.0000008;Bosentanum;1 MG;91250;C;125 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000365;Lazertynib;1 MG;87600;C;240 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000054;Rituximabum;1 MG;5400;K;375 mg/m², 8 podań;wg ChPL, do weryfikacji
+5.08.09.0000015;Entekavirum;1 MG;183;C;0,5 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000276;Lomitapidum;1 MG;7300;C;20 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000326;Maribavirum;1 MG;44800;K;400 mg 2× dziennie przez 8 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000343;Elranatamabum;1 FIOL.;38;C;76 mg co tydz., od 25. tyg. co 2 tyg. (1 fiolka na podanie);wg ChPL, do weryfikacji
+5.08.09.0000071;Fingolimodum;1 MG;183;C;0,5 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000262;Acidum Carglumicum;1 MG;730000;C;100 mg/kg/d, dziecko 20 kg;wg ChPL, do weryfikacji
+5.08.09.0000123;Cobimetinibum;1 MG;16430;C;60 mg/d w dniach 1–21 cyklu 28-dniowego;wg ChPL, do weryfikacji
+5.08.09.0000265;Larotrectinibum;1 MG;73000;C;100 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000282;Abrocitinibum;1 MG;73000;C;200 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000364;Amiwantamab;1 MG;29400;C;1050 mg i.v. co tydz. ×4, potem co 2 tyg. (<80 kg);wg ChPL, do weryfikacji
+5.08.09.0000126;Teriflunomidum;1 MG;5110;C;14 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000368;Serplulimab;1 MG;5475;C;4,5 mg/kg co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000229;Erenumabum;1 MG;1680;C;140 mg co miesiąc;wg ChPL, do weryfikacji
+5.08.09.0000243;Glyceroli Phenylbutyras;1 G;5059;C;ok. 7 ml/m²/d (1,1 g/ml);wg ChPL, do weryfikacji
+5.08.09.0000335;Erdafitinibum;1 MG;2920;C;8 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000208;Trientinum Tetrahydrochloridum;1 MG;273750;C;ok. 750 mg/d w dawkach podzielonych;wg ChPL, do weryfikacji
+5.08.09.0000367;Pemigatinibum;1 MG;3285;C;13,5 mg/d w dniach 1–14 cyklu 21-dniowego;wg ChPL, do weryfikacji
+5.08.09.0000318;Niraparibum + Abirateronum;1 MG;438000;C;2 tabl. 100/500 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000334;Eptinezumabum;1 MG;435;C;100 mg co 12 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000119;Pirfenidonum;1 MG;877095;C;801 mg 3× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000206;Mercaptamini Bitartras;1 MG;474500;C;1,3 g/m²/d, dziecko 1 m²;wg ChPL, do weryfikacji
+5.08.09.0000222;Ivacaftorum, Lumacaftorum;1 MG;328500;C;2 tabl. 100/125 mg 2× dziennie (6–11 lat);wg ChPL, do weryfikacji
+5.08.09.0000125;Alemtuzumabum;1 MG;60;K;"12 mg/d przez 5 dni (1. kurs; 2. kurs po roku 3 dni)";wg ChPL, do weryfikacji
+5.08.09.0000240;Pretomanidum;1 MG;36400;K;200 mg raz dziennie przez 26 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000005;Betainum Anhydricum;1 MG;2190000;C;3 g 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000096;Ranibizumabum;1 MG;3.5;C;0,5 mg do oka, ok. 7 iniekcji w roku;wg ChPL, do weryfikacji
+5.08.09.0000041;Lamivudinum;1 MG;36500;C;100 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000061;Tobramycinum;1 MG;109500;C;300 mg 2× dziennie wziewnie, 28 dni leczenia i 28 dni przerwy;wg ChPL, do weryfikacji
+5.08.09.0000213;Levofloxacinum;1 MG;87600;C;240 mg 2× dziennie wziewnie, 28 dni leczenia i 28 dni przerwy;wg ChPL, do weryfikacji
+5.08.09.0000050;Peginterferonum Alfa-2a;0.001 MG;8640;K;180 µg co tydz. przez 48 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000352;Dabrafenibum;1 MG;38325;C;5,25 mg/kg/d, dziecko 20 kg;wg ChPL, do weryfikacji
+5.08.09.0000235;Bedaquilinum;1 MG;18800;K;400 mg/d przez 2 tyg., potem 200 mg 3× w tyg. przez 22 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000055;Sildenafilum;1 MG;21900;C;20 mg 3× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000016;Epoetinum Alfa;1000 J.M.;313;C;ok. 6000 j. co tydz. (hemodializa);wg ChPL, do weryfikacji
+5.08.09.0000006;Bevacizumabum;1 MG;18249;C;15 mg/kg co 3 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000003;Alglucosidasum Alfa;1 MG;36498;C;20 mg/kg co 2 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000353;Trametinibum;1 MG;183;C;0,025 mg/kg/d, dziecko 20 kg;wg ChPL, do weryfikacji
+5.08.09.0000118;Paclitaxelum Albuminatum;1 MG;8802;C;125 mg/m² w dniach 1, 8, 15 cyklu 28-dniowego;wg ChPL, do weryfikacji
+5.08.09.0000047;Nilotynibum;1 MG;219000;C;300 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000057;Sorafenibum;1 MG;292000;C;400 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000020;Factor ix Coagulationis Humanus;1 J.M.;218400;C;profilaktyka 30 j./kg 2× w tyg.;wg ChPL, do weryfikacji
+5.08.09.0000075;Pazopanibum;1 MG;292000;C;800 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000104;Ledipasvirum, Sofosbuvirum;1 MG;41160;K;1 tabl. 90/400 mg dziennie przez 12 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000228;Denosumabum;1 MG;1565;C;120 mg co 4 tyg.;wg ChPL, do weryfikacji
+5.08.09.0000128;Bosutinibum;1 MG;146000;C;400 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000220;Atalurenum;1 MG;365000;C;40 mg/kg/d, dziecko 25 kg;wg ChPL, do weryfikacji
