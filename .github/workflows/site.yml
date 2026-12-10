@@ -43,8 +43,14 @@ jobs:
         with:
           repository: tfbaranski/nfz_przetargi
           path: _src/konkursy
+      - uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: tfbaranski/infarma-certyfikaty
+          path: _src/certyfikaty
+          sparse-checkout: site
       - name: Złóż serwis
-        run: scripts/build_site.sh _src/kontrakty _src/pacjenci _src/dynamika _src/konkursy
+        run: scripts/build_site.sh _src/kontrakty _src/pacjenci _src/dynamika _src/konkursy _src/certyfikaty
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
