@@ -46,10 +46,16 @@ jobs:
       - uses: actions/checkout@v4
         continue-on-error: true
         with:
+          repository: tfbaranski/infarma-certyfikaty
+          path: _src/certyfikaty
+          sparse-checkout: site
+      - uses: actions/checkout@v4
+        continue-on-error: true
+        with:
           repository: tfbaranski/refundacje-monitor
           path: _src/refundacje
       - name: Złóż serwis
-        run: scripts/build_site.sh _src/kontrakty _src/pacjenci _src/dynamika _src/konkursy _src/refundacje
+        run: scripts/build_site.sh _src/kontrakty _src/pacjenci _src/dynamika _src/konkursy _src/certyfikaty _src/refundacje
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
