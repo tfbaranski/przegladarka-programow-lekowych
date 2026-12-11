@@ -43,7 +43,7 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000143;Nintedanibum;1 MG;109500;C;150 mg 2× dziennie;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000187;Guselkumabum;1 MG;652;C;100 mg co 8 tyg. po dawkach w tyg. 0 i 4;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000170;Benralizumabum;1 MG;196;C;astma: 30 mg co 4 tyg. ×3, potem co 8 tyg. (EGPA co 4 tyg.);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000066;Treprostynilum;1 MG;1472;C;ok. 40 ng/kg/min s.c./i.v. w ciągłym wlewie;wg ChPL, do weryfikacji
+5.08.09.0000066;Treprostynilum;1 MG;957;C;"start 1,25 ng/kg/min, stopniowe zwiększanie; średnio 26 ng/kg/min po 12 mies. (ChPL leku referencyjnego Remodulin); 70 kg";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000221;Darolutamidum;1 MG;438000;C;600 mg 2× dziennie;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000284;Burosumabum;1 MG;521;C;"XLH, dziecko 1–17 lat: 0,8 mg/kg co 2 tyg. (maks. 2 mg/kg), przyjęto 25 kg; dorośli 1 mg/kg co 4 tyg.";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000165;Palbociclibum;1 MG;34230;C;125 mg raz dziennie przez 21 dni, 7 dni przerwy (cykl 28-dniowy);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -56,7 +56,7 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000085;Golimumabum;1 MG;600;C;50 mg raz w miesiącu;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000132;Mepolizumabum;1 MG;1304;C;astma ciężka eozynofilowa: 100 mg co 4 tyg. (EGPA, HES: 300 mg co 4 tyg.);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000332;Farycymab;1 MG;36;C;"6 mg do oka: 3 dawki co miesiąc, potem co 8–16 tyg.; przyjęto 6 iniekcji w roku";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000137;Immunoglobulinum Humanum Subcutaneum;1 MG;365120;C;0,4 g/kg na 4 tyg. podawane s.c. (niedobory odporności);wg ChPL, do weryfikacji
+5.08.09.0000137;Immunoglobulinum Humanum Subcutaneum;1 MG;365120;C;"PID: 0,4–0,8 g/kg/mies. co 2–4 tyg. (SID 0,2–0,4 g/kg co 3–4 tyg.; CIDP 0,3–2,4 g/kg/mies.); przyjęto 0,4 g/kg co 4 tyg.";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000070;Certolizumabum Pegol;1 MG;5214;C;200 mg co 2 tyg. (albo 400 mg co 4 tyg.) po 400 mg w tyg. 0, 2, 4;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000107;Brentuximabum Vedotinum;1 MG;2016;K;"1,8 mg/kg co 3 tyg., 8–16 cykli (przyjęto 16); HL 1. linia z AVD: 1,2 mg/kg dni 1 i 15, 6 cykli";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000303;Tafamidisum;1 MG;22265;C;61 mg raz dziennie (kardiomiopatia ATTR);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -71,7 +71,7 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000110;Obinutuzumabum;1 MG;8000;K;"PBL: 1000 mg w dniach 1, 8, 15 cyklu 1 i w dniu 1 cykli 2–6; FL: podtrzymanie 1000 mg co 2 mies. do 2 lat";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000251;Sacituzumabum Govitecanum;1 MG;24332;C;10 mg/kg w dniach 1 i 8 cyklu 21-dniowego;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000147;Vedolizumabum;1 MG;1956;C;"300 mg i.v. co 8 tyg. (podtrzymanie; przy utracie odpowiedzi co 4 tyg.)";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000305;Foslevodopum + Foscarbidopum;1 MG;919800;C;ok. 10 ml/d w ciągłym wlewie s.c. (240+12 mg/ml);wg ChPL, do weryfikacji
+5.08.09.0000305;Foslevodopum + Foscarbidopum;1 MG;919800;C;"ciągły wlew s.c. 0,15–1,04 ml/h (240 mg/ml foslewodopy + 12 mg/ml foskarbidopy), maks. 6000 mg foslewodopy/d; przyjęto ok. 10,5 ml/d";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000031;Imiglucerasum;1 J.M.;109500;C;60 j./kg co 2 tyg. (dawka ustalana indywidualnie, od 15 j./kg);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000186;Enkorafenib;1 MG;164250;C;"450 mg raz dziennie z binimetynibem (czerniak, NSCLC); rak jelita grubego 300 mg/d";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000275;Dostarlimabum;1 MG;8690;C;500 mg co 3 tyg. ×6 z chemioterapią, potem 1000 mg co 6 tyg., do 3 lat;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -92,7 +92,7 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000023;Factor Viii Coagulationis Humanus Recombinate;1 J.M.;273000;C;"profilaktyka: Advate ok. 25 j./kg 3× w tyg. (przyjęto); Altuvoct 50 j./kg raz w tyg. (ok. 1/3 mniej)";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000295;Olipudaza Alfa;1 MG;5475;C;3 mg/kg co 2 tyg. (podtrzymanie);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000232;Letermovir;1 MG;48000;K;"480 mg raz dziennie przez 100 dni po HSCT (240 mg z cyklosporyną; po przeszczepie nerki 200 dni)";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000190;Romiplostimum;1 MCG;10950;C;ok. 3 µg/kg co tydz.;wg ChPL, do weryfikacji
+5.08.09.0000190;Romiplostimum;1 MCG;10950;C;"start 1 µg/kg co tydz., zwiększanie o 1 µg/kg do maks. 10 µg/kg; przyjęto 3 µg/kg";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000253;Siponimodum;1 MG;730;C;2 mg raz dziennie (CYP2C9*1*3 i *2*3: 1 mg);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000283;Asciminibum;1 MG;29200;C;"80 mg na dobę (80 mg raz albo 40 mg 2× dziennie); T315I 200 mg 2× dziennie";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000215;Tyldrakizumabum;1 MG;435;C;100 mg w tyg. 0 i 4, potem co 12 tyg. (200 mg przy >90 kg lub dużym nasileniu);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -110,15 +110,15 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000068;Omalizumabum;1 MG;3912;C;"pokrzywka: 300 mg co 4 tyg.; astma: 75–600 mg co 2–4 tyg. wg IgE i masy ciała";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000309;Glofitamabum;1 MG;342;K;2,5 i 10 mg w cyklu 1, potem 30 mg co 21 dni, łącznie maks. 12 cykli;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000349;Momelotinibum;1 MG;73000;C;200 mg raz dziennie;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000001;Adalimumabum;1 MG;1043;C;40 mg co 2 tyg.;wg ChPL, do weryfikacji
-5.08.09.0000193;Selexipagum;1 MCG;876000;C;1200 µg 2× dziennie (dawka indywidualna 200–1600 µg 2× dziennie);wg ChPL, do weryfikacji
+5.08.09.0000001;Adalimumabum;1 MG;1043;C;40 mg co 2 tyg. (ChPL leku referencyjnego Humira: RZS, łuszczyca, choroba Crohna);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
+5.08.09.0000193;Selexipagum;1 MCG;876000;C;"start 200 µg 2× dziennie, co tydz. +200 µg do maks. tolerowanej (≤1600 µg 2× dziennie); przyjęto 1200 µg";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000347;Fruquintinibum;1 MG;1369;C;5 mg raz dziennie przez 21 dni, 7 dni przerwy (cykl 28-dniowy);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000311;Teclistamabum;1 MG;2738;C;"1,5 mg/kg co tydz. w tyg. 2–8, 3 mg/kg co 2 tyg. w tyg. 9–24, potem 3 mg/kg co 4 tyg. (podtrzymanie; 1. rok ok. 3900 mg)";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000199;Midostaurinum;1 MG;42000;K;AML: 50 mg 2× dziennie w dniach 8–21 cykli indukcji i konsolidacji (do 6), potem 50 mg 2× dziennie przez do 12 cykli podtrzymania;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000289;Cannabidiolum;1 MG;73000;C;10 mg/kg/d podtrzymanie (maks. 20–25 mg/kg/d), przyjęto dziecko 20 kg;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000062;Toxinum Botulinicum Typum a ad Iniectabile a 100;1 J.M.;1200;C;300 j. co 12 tyg.;wg ChPL, do weryfikacji
 5.08.09.0000256;Avatrombopag;1 MG;7300;C;ITP: start 20 mg raz dziennie, zakres 20 mg/tydz.–40 mg/d;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000127;Levodopum, Carbidopum;1 MG;547500;C;ok. 60 ml żelu dziennie (20+5 mg/ml);wg ChPL, do weryfikacji
+5.08.09.0000127;Levodopum, Carbidopum;1 MG;748250;C;"poranna 5–10 ml + ciągły wlew 2–6 ml/h (20 mg/ml lewodopy + 5 mg/ml karbidopy); przyjęto przykład z ChPL: 1640 mg lewodopy/d";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000297;Natalizumabum;1 MG;3912;C;300 mg s.c. (2 × 150 mg) co 4 tyg.;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000328;Talquetamabum;1 MG;1460;C;0,8 mg/kg co 2 tyg. po zwiększaniu dawki (albo 0,4 mg/kg co tydz.);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000271;Tucatinibum;1 MG;219000;C;300 mg 2× dziennie z trastuzumabem i kapecytabiną;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -133,7 +133,7 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000360;Sotatercept;1 FIOL.;17;C;"0,7 mg/kg s.c. co 3 tyg. po dawce początkowej 0,3 mg/kg; 70 kg: 1 fiolka 60 mg";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000359;Sotatercept;1 AMP.-STRZ.;17;C;"0,7 mg/kg s.c. co 3 tyg. po dawce początkowej 0,3 mg/kg; 70 kg: 1 zestaw 60 mg";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000231;Fremanezumabum;1 MG;2700;C;225 mg co miesiąc albo 675 mg co 3 mies.;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000267;Filgotinibum;1 MG;73000;C;200 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000267;Filgotinibum;1 MG;73000;C;200 mg raz dziennie (≥65 lat i podwyższone ryzyko: 100 mg);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000142;Eltrombopagum;1 MG;18250;C;ITP: 50 mg raz dziennie (maks. 75 mg);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000040;Interferonum Beta-1b;0.001 MG;45625;C;250 µg s.c. co drugi dzień;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000250;Ramucirumabum;1 MG;14600;C;"8 mg/kg co 2 tyg. (rak żołądka, jelita grubego, HCC); NSCLC 10 mg/kg";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -147,7 +147,7 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000063;Toxinum Botulinicum Typum a ad Iniectabile a 500;1 J.M.;4000;C;1000 j. co 12 tyg.;wg ChPL, do weryfikacji
 5.08.09.0000160;Blinatumomabum;1 MCG;3136;K;"28 µg/d w ciągłym wlewie przez 28 dni, 14 dni przerwy; do 4 cykli (MRD+, konsolidacja)";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000350;Tofersenum;1 MG;1304;C;100 mg dooponowo: 3 dawki co 14 dni, potem co 28 dni;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000185;Dinutuximabum Beta;1 MG;350;K;10 mg/m²/d przez 10 dni, 5 cykli, dziecko 0,7 m²;wg ChPL, do weryfikacji
+5.08.09.0000185;Dinutuximabum Beta;1 MG;350;K;"100 mg/m² na cykl (10 mg/m²/d przez 10 dni lub 20 mg/m²/d przez 5 dni), 5 cykli po 35 dni; dziecko 0,7 m²";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000315;Ivosidenibum;1 MG;182500;C;500 mg raz dziennie;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000273;Anifrolumabum;1 MG;3912;C;300 mg i.v. co 4 tyg. (s.c. 120 mg co tydz.);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000163;Agalsidasum Alfa;1 MG;365;C;0,2 mg/kg i.v. co 2 tyg.;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -174,7 +174,7 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000330;Vutrisiranum;1 MG;100;C;25 mg s.c. co 3 mies.;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000033;Infliximabum;1 MG;2282;C;"5 mg/kg i.v. co 8 tyg. (choroba Crohna, WZJG); RZS: 3 mg/kg co 8 tyg.";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000344;Capivasertibum;1 MG;166848;C;400 mg 2× dziennie przez 4 dni, 3 dni przerwy (z fulwestrantem);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000093;Epoprostenolum;1 MG;1104;C;ok. 30 ng/kg/min w ciągłym wlewie i.v.;wg ChPL, do weryfikacji
+5.08.09.0000093;Epoprostenolum;1 MG;1104;C;"ciągły wlew i.v., dawka indywidualna (start ok. 4 ng/kg/min poniżej maks. tolerowanej, potem zwiększanie o 1–2 ng/kg/min); ChPL nie podaje typowej dawki – przyjęto 30 ng/kg/min";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000308;Epcoritamabum;1 MG;1248;C;48 mg: co tydz. w cyklach 1–3 (po zwiększaniu dawki), co 2 tyg. w cyklach 4–9, potem co 4 tyg. (cykle 28-dniowe);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000266;Azacitidine;1 MG;54768;C;300 mg raz dziennie w dniach 1–14 cyklu 28-dniowego;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000300;Mogamulizumabum;1 MG;1960;C;1 mg/kg co tydz. w cyklu 1, potem co 2 tyg. (dni 1 i 15 cyklu 28-dniowego);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -188,8 +188,8 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000214;Tolvaptanum;1 MG;43800;C;docelowo 120 mg/d (90 mg rano + 30 mg po 8 godz.);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000146;Pasireotidum;1 MG;522;C;"LAR: akromegalia 40 mg i.m. co 4 tyg. (maks. 60 mg); choroba Cushinga 10–40 mg co 4 tyg.";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000048;Palivizumabum;1 MG;375;K;15 mg/kg co miesiąc w sezonie RSV, zwykle 5 dawek, przyjęto niemowlę 5 kg;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000354;Infliximabum;1 MG;3128;C;120 mg s.c. co 2 tyg.;wg ChPL, do weryfikacji
-5.08.09.0000021;Factor ix Coagulationis Humanus Recombinate;1 J.M.;182490;C;profilaktyka 50 j./kg co tydz.;wg ChPL, do weryfikacji
+5.08.09.0000354;Infliximabum;1 MG;3128;C;s.c. 120 mg co 2 tyg. po indukcji i.v. lub s.c.;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
+5.08.09.0000021;Factor ix Coagulationis Humanus Recombinate;1 J.M.;292000;C;"profilaktyka: średnio 40 j./kg co 3–4 dni (13–78 j./kg); 70 kg";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000169;Ustekinumabum;1 MG;390;K;jednorazowa indukcja i.v. ok. 6 mg/kg: 390 mg (3 fiolki) przy 55–85 kg;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000270;Isatuximabum;1 MG;19600;C;10 mg/kg i.v. co tydz. w cyklu 1, potem co 2 tyg. (cykle 28-dniowe);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000310;Somatrogonum;1 MG;1032;C;"0,66 mg/kg s.c. raz w tyg.; dziecko 30 kg";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -198,16 +198,16 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000313;Canakinumabum;1 MG;3651;C;"choroba Stilla: 4 mg/kg (maks. 300 mg) co 4 tyg.; CAPS: 150 mg co 8 tyg.";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000122;Trametinibum;1 MG;730;C;2 mg raz dziennie z dabrafenibem;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000184;Brygatynib;1 MG;65700;C;90 mg raz dziennie przez 7 dni, potem 180 mg raz dziennie;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000333;Avacopanum;1 MG;21900;C;30 mg 2× dziennie;wg ChPL, do weryfikacji
+5.08.09.0000333;Avacopanum;1 MG;21900;C;30 mg 2× dziennie;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000317;Mirikizumabum;1 MG;900;K;WZJG: 300 mg i.v. w tyg. 0, 4, 8 (choroba Crohna: 900 mg);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000269;Esketaminum;1 MG;3360;C;56–84 mg donosowo, ok. 40 sesji w roku;wg ChPL, do weryfikacji
+5.08.09.0000269;Esketaminum;1 MG;3360;C;"indukcja 56–84 mg 2× w tyg. przez 4 tyg., potem raz w tyg. i od tyg. 9 co 1–2 tyg.; przyjęto 40 sesji × 84 mg";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000302;Romosozumabum;1 MG;2520;K;210 mg s.c. co miesiąc przez 12 mies.;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000329;Tremelimumab;1 MG;375;K;NSCLC: 75 mg co 3 tyg. ×4 z chemioterapią + 5. dawka w tyg. 16 (HCC: 300 mg jednorazowo);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000345;Crovalimab;1 MG;8867;C;40–100 kg: 1000 mg i.v. w dniu 1, 340 mg s.c. w dniach 2, 8, 15, 22, potem 680 mg s.c. co 4 tyg.;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000209;Amifampridinum;1 MG;21900;C;60 mg/d w dawkach podzielonych;wg ChPL, do weryfikacji
+5.08.09.0000209;Amifampridinum;1 MG;21900;C;"start 15 mg/d, co 4–5 dni +5 mg do maks. 60 mg/d w 3–4 dawkach; przyjęto 60 mg";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000258;Entrektynib;1 MG;219000;C;600 mg raz dziennie;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000180;Pegvisomantum;1 MG;5475;C;"80 mg nasycająco, potem 10–30 mg/d (co 5 mg wg IGF-I); przyjęto 15 mg/d";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000026;Glatirameri Acetas;1 MG;6257;C;40 mg 3× w tyg.;wg ChPL, do weryfikacji
+5.08.09.0000026;Glatirameri Acetas;1 MG;6257;C;40 mg s.c. 3× w tyg.;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000254;Talazoparibum;1 MG;365;C;1 mg raz dziennie (rak prostaty z enzalutamidem: 0,5 mg);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000324;Budesonidum;1 MG;4400;K;16 mg raz dziennie przez 9 mies., potem 8 mg przez 2 tyg.;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000111;Peginterferonum Beta-1a;1 MCG;3259;C;125 µg co 14 dni (po zwiększaniu 63 i 94 µg);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -226,8 +226,8 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000346;Danicopanum;1 MG;164250;C;150 mg 3× dziennie (możliwe 200 mg 3× dziennie);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000195;Inotuzumabum Ozogamicini;1 MG;11;K;"cykl 1: 1,8 mg/m² (0,8+0,5+0,5), kolejne 1,5 mg/m²; 2–3 cykle przed HSCT, do 6 bez HSCT; przyjęto 4 cykle, 1,8 m²";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000076;Vemurafenibum;1 MG;700800;C;960 mg 2× dziennie;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000060;Tenofovirum Disoproxilum;1 MG;89425;C;245 mg raz dziennie;wg ChPL, do weryfikacji
-5.08.09.0000198;Ixazomibum;1 MG;157;C;4 mg w dniach 1, 8, 15 cyklu 28-dniowego;wg ChPL, do weryfikacji
+5.08.09.0000060;Tenofovirum Disoproxilum;1 MG;89425;C;245 mg raz dziennie (ChPL leku referencyjnego Viread);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
+5.08.09.0000198;Ixazomibum;1 MG;157;C;4 mg w dniach 1, 8, 15 cyklu 28-dniowego;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000179;L-karnitina;1 G;730;C;ok. 100 mg/kg/d, dziecko 20 kg (2 g/d);wg ChPL, do weryfikacji
 5.08.09.0000210;Brolucizumabum;1 MG;30;C;"6 mg do oka: 3 dawki co miesiąc, potem co 8–12 tyg. (DME: 5 dawek co 6 tyg.); przyjęto ok. 5 iniekcji rocznie";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000246;Mercaptamini Hydrochloridum;1 MG;988;C;"1 kropla do oka 4× dziennie; butelka (5 ml) wyrzucana po 7 dniach";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -237,7 +237,7 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000316;Loncastuximabum Tesirini;1 FIOL.;19;C;0,15 mg/kg co 21 dni w cyklach 1–2, potem 0,075 mg/kg co 21 dni;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000091;Afatynib;1 MG;14600;C;40 mg raz dziennie (możliwe 50 mg);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000175;Toxinum Botulinicum Typum a ad Iniectabile a 100 (2);1 J.;1200;C;300 j. co 12 tyg.;wg ChPL, do weryfikacji
-5.08.09.0000094;Paricalcitolum;1 MCG;782;C;ok. 5 µg i.v. 3× w tyg. (hemodializa);wg ChPL, do weryfikacji
+5.08.09.0000094;Paricalcitolum;1 MCG;782;C;"i.v. w czasie dializy nie częściej niż co drugi dzień, dawka wg iPTH (zmiana o 2–4 µg co 2–4 tyg.); przyjęto ok. 5 µg 3× w tyg.";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000236;Gemtuzumabum Ozogamicinum;1 MG;25;K;3 mg/m² (maks. 5 mg) w dniach 1, 4, 7 indukcji + 1 dawka w każdej z 2 konsolidacji;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000115;Kryzotynib;1 MG;182500;C;250 mg 2× dziennie;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000067;Triptorelinum;1 MG;45;C;3,75 mg co miesiąc;wg ChPL, do weryfikacji
@@ -274,14 +274,14 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000318;Niraparibum + Abirateronum;1 MG;438000;C;2 tabl. niraparyb 100 mg/abirateron 500 mg raz dziennie;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000334;Eptinezumabum;1 MG;435;C;100 mg i.v. co 12 tyg. (część chorych 300 mg);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000119;Pirfenidonum;1 MG;877095;C;801 mg 3× dziennie po 14 dniach zwiększania (ChPL leku referencyjnego Esbriet);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000206;Mercaptamini Bitartras;1 MG;474500;C;1,3 g/m²/d, dziecko 1 m²;wg ChPL, do weryfikacji
+5.08.09.0000206;Mercaptamini Bitartras;1 MG;474500;C;"do 12 lat: 1,3 g/m²/d w 4 dawkach (>12 lat i >50 kg: 2 g/d); dziecko 1 m²";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000222;Ivacaftorum, Lumacaftorum;1 MG;328500;C;6–11 lat: 2 tabl. lumakaftor 100 mg/iwakaftor 125 mg co 12 h (≥12 lat: 2 tabl. 200/125 mg co 12 h);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000125;Alemtuzumabum;1 MG;60;K;"kurs 1: 12 mg/d i.v. przez 5 dni; kurs 2 po 12 mies.: 12 mg/d przez 3 dni";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000240;Pretomanidum;1 MG;36400;K;200 mg raz dziennie przez 26 tyg. (z bedachiliną i linezolidem);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000005;Betainum Anhydricum;1 MG;2555000;C;"100 mg/kg/d w 2 dawkach; 70 kg: ok. 7 g/d";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000096;Ranibizumabum;1 MG;3.5;C;"0,5 mg do oka co ≥4 tyg., początkowo co miesiąc, potem wg aktywności; przyjęto ok. 7 iniekcji rocznie";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000041;Lamivudinum;1 MG;36500;C;WZW B: 100 mg raz dziennie (ChPL leku referencyjnego Zeffix);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000061;Tobramycinum;1 MG;109500;C;300 mg 2× dziennie wziewnie, 28 dni leczenia i 28 dni przerwy;wg ChPL, do weryfikacji
+5.08.09.0000061;Tobramycinum;1 MG;109500;C;300 mg 2× dziennie wziewnie, cykle 28 dni leczenia i 28 dni przerwy;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000213;Levofloxacinum;1 MG;87600;C;240 mg 2× dziennie wziewnie, cykle 28 dni leczenia i 28 dni przerwy;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000050;Peginterferonum Alfa-2a;0.001 MG;8640;K;WZW B: 180 µg s.c. raz w tyg. przez 48 tyg.;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000352;Dabrafenibum;1 MG;36500;C;"dawka wg masy ciała; 18–21 kg: 50 mg 2× dziennie (z trametynibem)";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
@@ -298,5 +298,5 @@ kod;substancja;jednostka_nfz;dawka_rok;typ;schemat;status
 5.08.09.0000075;Pazopanibum;1 MG;292000;C;800 mg raz dziennie;zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000104;Ledipasvirum, Sofosbuvirum;1 MG;41160;K;1 tabl. 90/400 mg raz dziennie przez 12 tyg. (8–24 tyg. zależnie od wskazania);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000228;Denosumabum;1 MG;1565;C;120 mg s.c. co 4 tyg. (guz olbrzymiokomórkowy: + dawki w dniach 8 i 15);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
-5.08.09.0000128;Bosutinibum;1 MG;146000;C;400 mg raz dziennie;wg ChPL, do weryfikacji
+5.08.09.0000128;Bosutinibum;1 MG;146000;C;nowo rozpoznana CML: 400 mg raz dziennie (oporność: 500 mg);zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
 5.08.09.0000220;Atalurenum;1 MG;365000;C;"40 mg/kg/d (10 + 10 + 20 mg/kg); dziecko 25 kg";zweryfikowane z ChPL (EMA, pkt 4.2), 12.2026
