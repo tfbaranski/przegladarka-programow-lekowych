@@ -8,9 +8,10 @@
 #   /dynamika/      dynamika pacjentów w ośrodkach z repozytorium nfz-dynamika-pacjentow (dane z /pacjenci/data.json)
 #   /konkursy/      konkursy NFZ na programy lekowe w 16 OW z repozytorium nfz_przetargi (scripts/build_site.py --shared)
 #   /certyfikaty/   przeglądarka bazy certyfikatów INFARMA z repozytorium infarma-certyfikaty (katalog site/); bez kafelka, noindex
-# Użycie: scripts/build_site.sh <katalog nfz-kontrakty-pl> <katalog PL-dashboard> [<katalog nfz-dynamika-pacjentow>] [<katalog nfz_przetargi>] [<katalog infarma-certyfikaty>]
+#   /refundacje/    procesy refundacyjne (AOTMiT, RP, KE, obwieszczenia) z repozytorium refundacje-monitor; bez kafelka, noindex
+# Użycie: scripts/build_site.sh <katalog nfz-kontrakty-pl> <katalog PL-dashboard> [<katalog nfz-dynamika-pacjentow>] [<katalog nfz_przetargi>] [<katalog infarma-certyfikaty>] [<katalog refundacje-monitor>]
 set -euo pipefail
-K="${1:?podaj katalog nfz-kontrakty-pl}"; P="${2:?podaj katalog PL-dashboard}"; Y="${3:-}"; Z="${4:-}"; C="${5:-}"
+K="${1:?podaj katalog nfz-kontrakty-pl}"; P="${2:?podaj katalog PL-dashboard}"; Y="${3:-}"; Z="${4:-}"; C="${5:-}"; R="${6:-}"
 OUT="${OUT:-_site}"
 rm -rf "$OUT"; mkdir -p "$OUT/assets" "$OUT/przegladarka" "$OUT/kontrakty/data" "$OUT/kontrakty/vendor" "$OUT/pacjenci"
 cp index.html CNAME .nojekyll "$OUT/"
@@ -46,5 +47,10 @@ if [ -n "$C" ] && [ -f "$C/site/index.html" ]; then
   cp -r "$C/site/." "$OUT/certyfikaty/"
 else
   echo "Uwaga: brak katalogu infarma-certyfikaty – pomijam /certyfikaty/" >&2
+fi
+if [ -n "$R" ] && [ -f "$R/scripts/build_site.py" ]; then
+  python3 "$R/scripts/build_site.py" "$OUT/refundacje" --shared || echo "Uwaga: nie udało się złożyć /refundacje/" >&2
+else
+  echo "Uwaga: brak katalogu refundacje-monitor – pomijam /refundacje/" >&2
 fi
 echo "Złożono $OUT: $(find "$OUT" -type f | wc -l) plików, $(du -sh "$OUT" | cut -f1)"
